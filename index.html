@@ -507,15 +507,15 @@ h1,h2,h3{margin:0}
  <clipPath id="hShClip"><use href="#nvB"/></clipPath>
  <linearGradient id="hShG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <radialGradient id="hLab" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#F9A443"/><stop offset="1" stop-color="#EE7D05"/></radialGradient>
- <radialGradient id="hVshG"><stop offset="0" stop-color="#2A0E25" stop-opacity=".9"/><stop offset="1" stop-color="#2A0E25" stop-opacity="0"/></radialGradient>
 </defs>
-<ellipse id="hVsh" cx="452" cy="338" rx="150" ry="16" fill="url(#hVshG)" opacity="0"/>
+<circle id="hW1" cx="452" cy="162" r="172" fill="none" stroke="#EE7D05" stroke-width="8" opacity="0"/>
+<circle id="hW2" cx="452" cy="162" r="172" fill="none" stroke="#9E1A76" stroke-width="5" opacity="0"/>
+<g id="hVin" opacity="0"><circle cx="452" cy="162" r="170" fill="#150a13"/><circle cx="452" cy="162" r="72" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="81" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="99" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="108" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="117" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="126" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="135" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="144" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="153" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="162" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><path d="M452 162L560 20A170 170 0 0 1 610 80Z" fill="#fff" opacity=".1"/><path d="M452 162L344 304A170 170 0 0 1 294 244Z" fill="#fff" opacity=".07"/><circle cx="452" cy="162" r="58" fill="url(#hLab)"/><circle cx="452" cy="162" r="7" fill="#150a13"/></g>
 <use id="hO" href="#nvO" style="fill:#9E1A76"/>
 <use id="hN" href="#nvN" style="fill:#9E1A76"/><use id="hV" href="#nvV" style="fill:#9E1A76"/><use id="hA" href="#nvA" style="fill:#9E1A76"/>
 <g clip-path="url(#hBclip)"><use id="hB" href="#nvB" style="fill:#9E1A76"/></g>
 <use id="h9" href="#nv9" style="fill:#EE7D05"/><use id="h4" href="#nv4" style="fill:#EE7D05"/><use id="hD" href="#nvD" style="fill:#EE7D05"/><use id="h1" href="#nv1" style="fill:#EE7D05"/>
 <g clip-path="url(#hShClip)"><rect id="hSh" x="-520" y="-20" width="380" height="370" fill="url(#hShG)" transform="skewX(-20)"/></g>
-<g id="hVin" opacity="0"><circle cx="452" cy="162" r="170" fill="#150a13"/><circle cx="452" cy="162" r="72" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="81" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="99" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="108" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="117" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="126" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="135" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="144" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="153" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="162" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><path d="M452 162L560 20A170 170 0 0 1 610 80Z" fill="#fff" opacity=".12"/><path d="M452 162L344 304A170 170 0 0 1 294 244Z" fill="#fff" opacity=".08"/><circle cx="452" cy="162" r="60" fill="url(#hLab)"/><use href="#nvO" transform="translate(452 162) scale(.15) translate(-452 -162)" style="fill:#9E1A76"/><circle cx="452" cy="162" r="6" fill="#150a13"/><circle cx="452" cy="162" r="168" fill="none" stroke="#000" stroke-width="4"/></g>
 </svg></a>
   <a class="wa" id="waTop" target="_blank" rel="noopener"></a>
  </div></div>
@@ -712,77 +712,70 @@ h1,h2,h3{margin:0}
 
 <div class="toast" id="toast" hidden role="status"></div>
 <audio id="au" preload="none"></audio>
-<script>/* logo animado: un vinilo rueda a lo largo del logo y lo va haciendo aparecer; la O sigue girando */
+<script>/* logo animado: la O de NOVA es un vinilo que gira; cada tantos segundos el disco vuelve a aparecer en la O */
 {
   const S = document.getElementById("nvSvg"); if (S) {
   const $i = id => document.getElementById(id);
-  const E = { vin:$i("hVin"), sh0:$i("hVsh"), O:$i("hO"), N:$i("hN"), V:$i("hV"), A:$i("hA"), Br:$i("hBr"), d9:$i("h9"), d4:$i("h4"), dD:$i("hD"), d1:$i("h1"), sh:$i("hSh") };
-  const CX = 452, CY = 162, R = 170, X0 = -240, X1 = 2160;
-  const PASE_CADA = 9000, PASE_DUR = 1800, ENTRADA = 1900, FIN = 2550;   // milisegundos
+  const E = { vin:$i("hVin"), O:$i("hO"), N:$i("hN"), V:$i("hV"), A:$i("hA"), Br:$i("hBr"), d9:$i("h9"), d4:$i("h4"), dD:$i("hD"), d1:$i("h1"), sh:$i("hSh"), w1:$i("hW1"), w2:$i("hW2") };
+  const CX = 452, CY = 162;
+  const DISCO_CADA = 8000, DISCO_DUR = 2000, FIN = 2400;   // milisegundos
   const clamp = x => x < 0 ? 0 : x > 1 ? 1 : x;
+  const prog = (t, a, b) => clamp((t - a) / (b - a));
   const outCubic = x => 1 - Math.pow(1 - x, 3);
   const outExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
-  const inOut = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
   const outBack = (x, s) => { s = s || 1.7; const c = s + 1; return x <= 0 ? 0 : 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
   const at = (s, x, y) => `translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})`;
-  /* [elemento, borde izquierdo, centro x, centro y] */
-  const PIEZAS = [[E.N,0,132,300],[E.V,609,753,300],[E.A,853,991,300],[E.d9,1280,1352,160],[E.d4,1430,1516,164],[E.dD,1610,1639,250],[E.d1,1690,1712,161]];
-  const vinilo = (p, alfa) => {   // posición del disco: rueda (gira según lo que avanza)
-    const x = X0 + (X1 - X0) * inOut(p), dx = x - CX, a = (x - X0) / R * 57.2958;
-    E.vin.setAttribute("transform", `translate(${dx.toFixed(1)} 0) rotate(${a.toFixed(1)} ${CX} ${CY})`);
-    E.sh0.setAttribute("transform", `translate(${dx.toFixed(1)} 0)`);
-    const fade = x < X0 + 260 ? (x - X0) / 260 : x > X1 - 260 ? (X1 - x) / 260 : 1;
-    E.vin.setAttribute("opacity", (clamp(fade) * alfa).toFixed(3)); E.sh0.setAttribute("opacity", (clamp(fade) * alfa * .35).toFixed(3));
-    return x;
-  };
-  let angO = 0;
-  const ponerO = (s, extra) => E.O.setAttribute("transform", `rotate(${(angO + (extra || 0)).toFixed(2)} ${CX} ${CY})` + (s && s !== 1 ? " " + at(s, CX, CY) : ""));
-  function entrada(t) {   // 0 … FIN
-    const x = vinilo(clamp(t / ENTRADA), 1);
-    PIEZAS.forEach(([el, x0, cx, cy]) => { const q = clamp((x - x0) / 230);
-      el.setAttribute("opacity", Math.min(1, q * 3).toFixed(3)); el.setAttribute("transform", `translate(0 ${((1 - outCubic(q)) * 40).toFixed(1)}) ` + at(Math.max(.001, .5 + .5 * outBack(q, 1.8)), cx, cy)); });
-    E.Br.setAttribute("width", Math.max(0, Math.min(830, x - 1093 + 40)).toFixed(1));
-    const qo = clamp((x - 285) / 520);
-    E.O.setAttribute("opacity", Math.min(1, qo * 3).toFixed(3));
-    angO = 0; ponerO(.6 + .4 * outBack(clamp(qo * 1.4), 1.5), -480 * (1 - outExpo(qo)));
-    E.sh.setAttribute("x", (-520 + 2600 * clamp((t - 1950) / 600)).toFixed(0));
+  const DIG = [[E.d9,1352,160,850],[E.d4,1516,164,930],[E.dD,1639,250,1010],[E.d1,1712,161,1090]];
+  const LET = [[E.N,132,250],[E.V,753,350],[E.A,991,450]];
+  let ang = 0;
+  /* disco en la O: aparece girando, la espiral cae encima girando rápido y el disco se va (t en ms desde que empieza) */
+  function disco(t, base) {
+    const pv = outBack(prog(t, 0, 480), 1.4), fv = 1 - prog(t, 950, 1450);
+    E.vin.setAttribute("opacity", (t < 950 ? Math.min(1, t / 120) : fv).toFixed(3));
+    E.vin.setAttribute("transform", at(Math.max(.001, pv * (1 - .06 * prog(t, 950, 1450))), CX, CY) + ` rotate(${t * .9} ${CX} ${CY})`);
+    const po = prog(t, 650, 1550);
+    const op = base !== null ? (t < 650 ? 1 - prog(t, 0, 200) : Math.min(1, prog(t, 650, 900) * 1.1)) : Math.min(1, prog(t, 650, 900) * 1.1);
+    E.O.setAttribute("opacity", op.toFixed(3));
+    E.O.setAttribute("transform", `rotate(${((base || 0) - 600 * (1 - outExpo(po))).toFixed(2)} ${CX} ${CY}) ` + at(1.22 - .22 * outCubic(po), CX, CY));
+    E.sh.setAttribute("x", (-520 + 2600 * prog(t, 1450, 2050)).toFixed(0));
+    [[E.w1, 1300], [E.w2, 1480]].forEach(([w, d]) => { const p = prog(t, d, d + 800);
+      w.setAttribute("r", (172 + 150 * outCubic(p)).toFixed(1)); w.setAttribute("opacity", (p > 0 && p < 1 ? .7 * (1 - p) : 0).toFixed(3)); });
   }
-  function pase(t) {   // el disco vuelve a pasar y empuja las letras al pasar
-    const x = vinilo(clamp(t / PASE_DUR), 1);
-    PIEZAS.forEach(([el, x0, cx, cy]) => { const d = (x - cx) / 190, b = Math.exp(-d * d * 2.2);
-      el.setAttribute("opacity", 1); el.setAttribute("transform", `translate(0 ${(-14 * b).toFixed(1)}) ` + at(1 + .07 * b, cx, cy)); });
-    const d = (x - CX) / 190; ponerO(1 + .06 * Math.exp(-d * d * 2.2));
+  function render(t) {   // entrada completa
+    disco(t, null);
+    LET.forEach(([el, cx, d]) => { const p = prog(t, d, d + 460), e = outBack(p, 1.6);
+      el.setAttribute("opacity", Math.min(1, p * 2.5).toFixed(3));
+      el.setAttribute("transform", `translate(0 ${(1 - outCubic(p)) * 70}) ` + at(.55 + .45 * e, cx, 300)); });
+    E.Br.setAttribute("width", (830 * outCubic(prog(t, 600, 1060))).toFixed(1));
+    DIG.forEach(([el, cx, cy, d]) => { const p = prog(t, d, d + 320);
+      el.setAttribute("opacity", p > 0 ? 1 : 0); el.setAttribute("transform", at(Math.max(.001, outBack(p, 2.2)), cx, cy)); });
   }
-  function quieto() { PIEZAS.forEach(([el]) => { el.setAttribute("opacity", 1); el.removeAttribute("transform"); }); E.Br.setAttribute("width", 830); E.O.setAttribute("opacity", 1); E.vin.setAttribute("opacity", 0); E.sh0.setAttribute("opacity", 0); E.sh.setAttribute("x", -520); ponerO(1); }
-  /* cuadro exacto en el tiempo T (ms), para exportar el video: entrada, 1,5 s quieto, pase del disco */
-  window.novaLogoAt = (T, giro) => { giro = giro || 30;
-    if (T < FIN) { entrada(T); return; }
-    angO = ((T - FIN) / 1000 * giro) % 360;
-    const k = T - FIN - 1500;
-    if (k >= 0 && k < PASE_DUR) pase(k); else quieto();
-  };
+  function quieto() { E.vin.setAttribute("opacity", 0); E.O.setAttribute("opacity", 1); E.sh.setAttribute("x", -520); E.w1.setAttribute("opacity", 0); E.w2.setAttribute("opacity", 0); }
+  const girarO = () => E.O.setAttribute("transform", `rotate(${ang.toFixed(2)} ${CX} ${CY})`);
+  /* cuadro exacto en el tiempo T (ms), para exportar el video */
+  window.novaLogoAt = (T, giro) => { if (T < FIN) { render(T); return; } quieto(); ang = ((T - FIN) / 1000 * (giro || 30)) % 360; girarO(); };
   if (!window.NOVA_EXPORT) {
   let mode = "enter", t0 = null, pasoT = 0, vel = 0, last = 0, raf = 0, visible = true;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   function loop(now) {
     if (t0 === null) { t0 = now; last = now; }
     const dt = Math.min(.05, (now - last) / 1000); last = now;
-    if (mode === "enter") { const t = now - t0; if (t >= FIN) { mode = "idle"; pasoT = now; quieto(); } else entrada(t); }
-    if (mode !== "enter") {
+    if (mode === "enter") { const t = now - t0; render(Math.min(t, FIN)); if (t >= FIN) { mode = "idle"; pasoT = now; ang = 0; vel = 0; quieto(); } }
+    else {
       const target = document.body.classList.contains("playing") ? 200 : 16;   // grados por segundo: 200 ≈ 33 rpm
-      vel += (target - vel) * Math.min(1, dt * 1.6); angO = (angO + vel * dt) % 360;
-      if (mode === "idle" && now - pasoT >= PASE_CADA) { mode = "pass"; pasoT = now; }
-      if (mode === "pass") { const t = now - pasoT; if (t >= PASE_DUR) { mode = "idle"; pasoT = now; quieto(); } else pase(t); }
-      else ponerO(1);
+      vel += (target - vel) * Math.min(1, dt * 1.6); ang = (ang + vel * dt) % 360;
+      if (mode === "idle" && now - pasoT >= DISCO_CADA) { mode = "disco"; pasoT = now; }
+      if (mode === "disco") { const t = now - pasoT; if (t >= DISCO_DUR) { mode = "idle"; pasoT = now; quieto(); girarO(); } else disco(t, ang); }
+      else girarO();
     }
     raf = (visible && !document.hidden) || mode === "enter" ? requestAnimationFrame(loop) : 0;
   }
   const kick = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); } };
-  window.novaLogoPlay = () => { if (reduce) { quieto(); return; } mode = "enter"; t0 = null; entrada(0); kick(); };
+  window.novaLogoPlay = () => { if (reduce) { render(FIN); quieto(); return; } mode = "enter"; t0 = null; render(0); kick(); };
   try { new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(S); } catch (e) {}
   document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
   window.novaLogoPlay();
-  setTimeout(() => { if (mode === "enter" && t0 === null) { mode = "idle"; pasoT = performance.now(); quieto(); } }, 2500);   // pestaña en segundo plano: mostrar el logo igual
+  setTimeout(() => { if (mode === "enter" && t0 === null) { render(FIN); quieto(); mode = "idle"; pasoT = performance.now(); } }, 2500);   // pestaña en segundo plano: mostrar el logo igual
   }
   }
 }
