@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio Nova 94.1 FM</title>
+<meta name="description" content="Radio Nova 94.1 FM, la radio de los clásicos. Escuchanos en vivo y mirá Nova TV desde Coronel Oviedo, Paraguay.">
+<meta name="theme-color" content="#2a0e25">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Nunito:wght@400;600;700;800;900&family=Righteous&display=swap" rel="stylesheet">
+<style>
+/* VOICE: la radio de los clásicos del interior: cálida, nostálgica, prolija; letra chica.
+   IDEA: el tocadiscos y la funda de vinilo: el logo gira como un disco, todo lo que suena es un vinilo.
+   PICTURE: Nova TV a todo el ancho y debajo un tocadiscos que gira y baja el brazo al escuchar.
+   COLOUR and TYPE: violeta #9E1A76 y naranja #EE7D05 del logo, ciruela de noche, crema de papel, ámbar; Righteous + Nunito, Monoton para las décadas.
+   LAYOUT: cabecera de rayos setentosos, TV, tocadiscos al aire, clásicos de la semana, clima, ranking de fundas, notas, app, pedidos, Zaik, pie violeta, reproductor de vidrio. */
+:root{color-scheme:light;--vi:#9E1A76;--vi2:#76104F;--vi3:#C2449F;--or:#EE7D05;--or2:#F79A2E;--am:#F6B23C;--cr:#FBF3E6;--cr2:#F3E3CC;--pa:#FFFCF7;--ink:#2A0E25;--mut:#79606F;--line:#EAD8C4;--ci:#1F0A1B;--ci2:#2D1028;--ci3:#3D1736;--pl:74px;--fd:"Righteous","Nunito",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--cr);color:var(--ink);font:14px/1.5 "Nunito",system-ui,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+svg{display:block}
+h1,h2,h3{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(28px,4vw,52px) 0}
+.ttl{font:400 clamp(22px,3vw,32px)/1.05 var(--fd);color:var(--vi);text-wrap:balance}
+.ttl-row{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.ttl-row p{margin:4px 0 0;color:var(--mut);font-size:13px}
+.more{font-weight:800;font-size:12px;border:1.5px solid var(--vi);color:var(--vi);border-radius:99px;padding:7px 14px;white-space:nowrap}
+.more:hover{background:var(--vi);color:#fff}
+.note{color:var(--mut);font-size:12px;margin:12px 0 0}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;flex:none}
+.ib svg{width:21px;height:21px}
+.arrows{display:flex;align-items:center;gap:4px}
+.arrows .ib{width:38px;height:38px;border:1.5px solid var(--line);background:var(--pa)}
+.arrows .ib:hover{border-color:var(--vi);color:var(--vi)}
+.arrows .ib svg{width:18px;height:18px}
+.stripes{height:12px;background:linear-gradient(var(--vi) 0 4px,var(--or) 4px 8px,var(--am) 8px 12px)}
+
+/* ===== cabecera ===== */
+.hd{position:relative;background:var(--cr);overflow:hidden}
+.hd-top{background:var(--ci);color:rgba(255,255,255,.82);font-size:12px;position:relative;z-index:2}
+.hd-top .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:12px}
+.soc{display:flex;gap:2px}
+.soc a{width:32px;height:32px;display:grid;place-items:center;border-radius:50%}
+.soc a:hover{background:rgba(255,255,255,.12)}
+.soc svg{width:16px;height:16px}
+.hd-main{position:relative}
+.hd-main::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from -90deg at 50% 135%,rgba(238,125,5,.13) 0deg 5deg,transparent 5deg 10deg,rgba(158,26,118,.07) 10deg 15deg,transparent 15deg 20deg);-webkit-mask:radial-gradient(120% 140% at 50% 135%,#000 30%,transparent 75%);mask:radial-gradient(120% 140% at 50% 135%,#000 30%,transparent 75%)}
+.hd-main .wrap{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:128px;gap:12px}
+.hd-date{display:flex;align-items:center;gap:7px;color:var(--mut);font-size:12px;font-weight:700}
+.hd-date svg{width:15px;height:15px;color:var(--vi)}
+.nv-logo{position:relative;display:block}
+.nv-logo::before{content:"";position:absolute;left:50%;top:50%;width:120%;height:220%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,252,247,.95),rgba(255,252,247,.6) 55%,transparent);pointer-events:none}
+.nv-logo svg{position:relative;width:380px;height:auto;overflow:visible}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#1FA855;color:#fff;font-weight:800;font-size:13px;border-radius:99px;padding:10px 16px;white-space:nowrap}
+.wa:hover{background:#178a45}
+.wa svg{width:18px;height:18px;flex:none}
+.hd .wa{justify-self:end}
+.menu-btn{display:none}
+
+/* ===== menú ===== */
+.nav{position:sticky;top:0;z-index:30;background:rgba(31,10,27,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;justify-content:center;overflow-x:auto;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{flex:none;display:flex;align-items:center;gap:7px;padding:13px 14px;color:rgba(255,255,255,.78);font-weight:800;font-size:13px;white-space:nowrap;border-bottom:3px solid transparent}
+.nav a:hover{color:#fff}
+.nav a.on{color:#fff;border-bottom-color:var(--or)}
+.nav a.nv-live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--or);animation:blink 1.4s infinite}
+@media(max-width:1000px){.nav .wrap{justify-content:flex-start}.nav a{padding:12px 10px;font-size:12px}}
+.drawer{position:fixed;inset:0;z-index:70;display:flex}
+.drawer-in{width:min(300px,84vw);background:var(--ci);color:#fff;padding:14px 18px;display:flex;flex-direction:column;gap:2px;overflow:auto}
+.drawer-in .nvl{width:180px;height:31px;margin:8px 0 14px;--l1:#fff;--l2:#fff;--l3:var(--vi)}
+.drawer-in .dl{padding:11px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-weight:800}
+.drawer-bg{flex:1;background:rgba(0,0,0,.5)}
+
+/* ===== TV + al aire ===== */
+.tvb{position:relative;background:radial-gradient(90% 70% at 50% 0%,#4a1a43 0%,var(--ci) 62%);color:#fff;overflow:hidden}
+.tvb::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% -30%,rgba(255,255,255,.035) 0 1px,transparent 1px 6px);pointer-events:none}
+.tvb .wrap{position:relative}
+.tv-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.tv-h h2{font:400 clamp(20px,2.4vw,26px)/1.1 var(--fd);display:flex;align-items:center;gap:10px}
+.vivo{display:inline-flex;align-items:center;gap:6px;background:var(--or);color:#fff;font:800 11px/1 "Nunito",sans-serif;border-radius:99px;padding:5px 10px}
+.vivo::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.led{display:flex;gap:3px;align-items:flex-end;height:22px}
+.led i{width:6px;height:100%;background:repeating-linear-gradient(to top,var(--am) 0 3px,transparent 3px 4px);-webkit-mask:linear-gradient(to top,#000 var(--h,40%),transparent var(--h,40%));mask:linear-gradient(to top,#000 var(--h,40%),transparent var(--h,40%));opacity:.85}
+.led i:nth-child(3n){background:repeating-linear-gradient(to top,var(--or) 0 3px,transparent 3px 4px)}
+.led i:nth-child(4n){background:repeating-linear-gradient(to top,var(--vi3) 0 3px,transparent 3px 4px)}
+.tv{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 24px 60px rgba(158,26,118,.35),0 6px 18px rgba(0,0,0,.5)}
+.tv video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
+.tv-snd{position:absolute;left:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.66);color:#fff;border-radius:99px;padding:9px 14px;font-weight:800;font-size:13px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tv-snd svg{width:18px;height:18px}
+.tv-snd.on{left:auto;right:56px;bottom:12px;width:36px;height:36px;padding:0;justify-content:center;background:rgba(0,0,0,.45);opacity:.65}
+.tv-snd.on:hover{opacity:1}
+.tv-snd.on span{display:none}
+.tv-snd.on svg{width:17px;height:17px}
+.tv-fs{position:absolute;right:12px;bottom:12px;z-index:2;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.45);color:#fff;opacity:.75}
+.tv-fs:hover{opacity:1}
+.tv-fs svg{width:18px;height:18px}
+.tv-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:74px;height:74px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.tv-play svg{width:32px;height:32px;margin-left:4px}
+.tv:fullscreen{border-radius:0;width:100vw;height:100vh;aspect-ratio:auto}
+.tv:-webkit-full-screen{border-radius:0;width:100vw;height:100vh}
+.tv-off{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,var(--ci),var(--vi));color:#fff;font-weight:800}
+.tv-ph{position:absolute;inset:0;width:100%;display:grid;place-items:center;align-content:center;gap:12px;color:#fff;text-align:center;background:linear-gradient(90deg,#FFF4E2 0 14.28%,#F6B23C 0 28.56%,#EE7D05 0 42.84%,#C2449F 0 57.12%,#9E1A76 0 71.4%,#5A1446 0 85.68%,#2A0E25 0)}
+.tv-ph::before{content:"";position:absolute;inset:0;background:rgba(31,10,27,.5)}
+.tv-ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(90deg,#2A0E25 0 20%,#FFF4E2 0 40%,#2A0E25 0 60%,#9E1A76 0 80%,#2A0E25 0);opacity:.9}
+.tv-ph>*{position:relative}
+.tv-ph .pc{width:74px;height:74px;border-radius:50%;background:var(--or);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.tv-ph .pc svg{width:32px;height:32px;margin-left:4px}
+.tv-ph b{font:400 clamp(17px,2.2vw,24px)/1.1 var(--fd)}
+.tv-ph small{font-size:13px;opacity:.88;padding:0 16px}
+
+.air{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:center;background:linear-gradient(135deg,rgba(61,23,54,.92),rgba(31,10,27,.92));border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.air-b{border-left:1px solid rgba(255,255,255,.1);padding-left:22px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.onair{display:inline-flex;align-items:center;gap:7px;background:var(--or);color:#fff;border-radius:99px;padding:3px 10px 3px 8px;font-weight:900;font-size:11px;line-height:1.5}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:11px}
+.eq b{width:2px;height:100%;background:currentColor;border-radius:1px;transform-origin:bottom;transform:scaleY(.4)}
+.eq b:nth-child(2){transform:scaleY(.8)}.eq b:nth-child(3){transform:scaleY(.55)}.eq b:nth-child(4){transform:scaleY(.9)}
+.playing .eq b{animation:eq .9s ease-in-out infinite alternate}
+.playing .eq b:nth-child(2){animation-delay:-.3s}.playing .eq b:nth-child(3){animation-delay:-.6s}.playing .eq b:nth-child(4){animation-delay:-.15s}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.air-a h1{font:400 clamp(21px,2.6vw,28px)/1.08 var(--fd);margin:9px 0 4px;text-wrap:balance}
+.air-meta{margin:0;color:rgba(255,255,255,.72);font-size:12px}
+.bplay{display:inline-flex;align-items:center;gap:10px;margin:14px 0 2px;background:var(--or);color:#fff;border-radius:99px;padding:6px 18px 6px 6px;font-weight:900;font-size:14px;box-shadow:0 8px 22px rgba(238,125,5,.35)}
+.bplay:hover{background:var(--or2)}
+.bplay .pi{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--or);display:grid;place-items:center}
+.bplay .pi svg{width:17px;height:17px}
+.lbl-s{font-size:11px;font-weight:900;color:var(--am);margin:12px 0 6px}
+.sn{display:flex;align-items:center;gap:10px}
+.sn img{width:42px;height:42px;border-radius:6px;flex:none;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.sn b{display:block;font-size:13px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sn span{display:block;font-size:12px;color:rgba(255,255,255,.7);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.emi{list-style:none;margin:0;padding:0}
+.emi li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.emi li:last-child{border-bottom:0}
+.emi .n{color:var(--am);font-size:12px;text-align:center}
+.emi b{display:block;font-size:13px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.emi small{display:block;font-size:12px;color:rgba(255,255,255,.62);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.emi .h{font-size:11px;color:rgba(255,255,255,.55);white-space:nowrap}
+.emi .now .h{color:var(--am);font-weight:800}
+.air-b .ver{margin-top:8px;font-weight:800;font-size:12px;color:var(--am)}
+.prev-note{font-size:11px;color:rgba(255,255,255,.5);margin:6px 0 0}
+.prev-note:empty{display:none}
+
+/* tocadiscos */
+.dk{position:relative;width:170px;aspect-ratio:1;border-radius:14px;background:linear-gradient(145deg,#3a1733,#160711);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -2px 6px rgba(0,0,0,.5),0 10px 24px rgba(0,0,0,.4);flex:none}
+.dk .vnl{position:absolute;left:7%;top:7%;width:78%}
+.vnl{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,transparent 0 31%,rgba(0,0,0,.0) 31%),repeating-radial-gradient(circle,#141014 0 1.2px,#221a21 1.2px 2.4px);box-shadow:0 4px 12px rgba(0,0,0,.6),inset 0 0 0 2px #0b080b;position:relative;animation:spin 1.8s linear infinite;animation-play-state:paused}
+.vnl::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 30deg,rgba(255,255,255,.16) 45deg,transparent 60deg 200deg,rgba(255,255,255,.1) 215deg,transparent 230deg)}
+.vnl .lb{position:absolute;inset:32%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#F9A443,var(--or) 70%);display:grid;place-items:center;box-shadow:0 0 0 2px rgba(0,0,0,.25)}
+.vnl .lb svg{width:72%;height:72%}
+.vnl .lb::after{content:"";position:absolute;width:9%;height:9%;border-radius:50%;background:#1a1218;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+.playing .vnl{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:4%;top:4%;width:44%;height:auto;transform-origin:78% 14%;transform:rotate(-30deg);transition:transform .9s cubic-bezier(.5,0,.2,1);filter:drop-shadow(2px 4px 3px rgba(0,0,0,.5))}
+.playing .arm{transform:rotate(0)}
+.dk .knob{position:absolute;left:8%;bottom:6%;width:9%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#b9a9b4);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.dk .rpm{position:absolute;right:8%;bottom:6%;font:800 9px/1 "Nunito",sans-serif;color:rgba(255,255,255,.5)}
+
+/* ===== clásicos de la semana ===== */
+.cls{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.cl-c{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:var(--pa);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(42,14,37,.06)}
+.slv{position:relative;width:clamp(150px,17vw,230px);aspect-ratio:1;flex:none;margin-right:40px}
+.slv .vnl{position:absolute;inset:4%;animation:none;transform:translateX(22%) rotate(0);transition:transform .6s ease}
+.cl-c:hover .slv .vnl{transform:translateX(32%) rotate(40deg)}
+.slv img{position:relative;width:100%;height:100%;border-radius:6px;box-shadow:4px 6px 16px rgba(42,14,37,.3);display:block}
+.cl-k{font-size:12px;font-weight:800;color:var(--or);margin:0}
+.cl-c h3{font:400 clamp(22px,2.6vw,30px)/1.05 var(--fd);color:var(--ink);margin:6px 0 4px}
+.cl-a{font-weight:800;color:var(--vi);margin:0;font-size:14px}
+.cl-d{margin:10px 0 14px;color:var(--mut);font-size:13px}
+.cl-c .wa{font-size:12px;padding:8px 14px}
+.dc{position:relative;overflow:hidden;background:var(--vi);color:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.dc::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 100% 100%,rgba(255,255,255,.06) 0 6deg,transparent 6deg 12deg);pointer-events:none}
+.dc>*{position:relative}
+.dc-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.dc-h p{margin:0;font-weight:800;font-size:12px;color:rgba(255,255,255,.8)}
+.dc-tabs{display:flex;gap:4px;background:rgba(0,0,0,.2);border-radius:99px;padding:3px}
+.dc-tabs button{font-weight:900;font-size:12px;padding:5px 11px;border-radius:99px;color:rgba(255,255,255,.8);min-height:30px}
+.dc-tabs button.on{background:var(--am);color:var(--ink)}
+.dc-big{font:400 clamp(54px,7vw,84px)/1 "Monoton",var(--fd);color:var(--am);margin:8px 0 2px;letter-spacing:2px}
+.dc-sub{margin:0 0 10px;font-size:13px;color:rgba(255,255,255,.85)}
+.dc ol{margin:0;padding:0;list-style:none;counter-reset:d}
+.dc li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.14);font-size:13px;counter-increment:d}
+.dc li::before{content:counter(d);font-weight:900;color:var(--am);font-size:12px}
+.dc li b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc li span{display:block;font-weight:600;color:rgba(255,255,255,.72);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc li i{font-style:normal;font-size:12px;color:rgba(255,255,255,.7)}
+
+/* ===== clima ===== */
+.wx{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;background:var(--pa);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.wx-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.wx-h h3{font-size:14px;font-weight:900}
+.wx-h small{color:var(--mut);font-size:11px}
+.wx-now{display:flex;align-items:center;gap:12px}
+.wx-now svg{width:52px;height:52px;flex:none}
+.wx-t{font:400 40px/1 var(--fd);color:var(--vi)}
+.wx-d{font-size:12px;color:var(--mut)}
+.wx-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.wx-day{background:var(--cr);border-radius:10px;padding:8px 4px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.wx-day b{font-size:12px}
+.wx-day svg{width:30px;height:30px}
+.wx-day span{font-size:13px;font-weight:800}
+.wx-day span i{font-style:normal;color:var(--mut);font-weight:600}
+.wx-day small{font-size:11px;color:var(--mut)}
+.wx-sp{border:1.5px dashed var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;justify-content:center;gap:6px;background:repeating-linear-gradient(-45deg,transparent 0 10px,rgba(246,178,60,.07) 10px 20px)}
+.wx-sp small{font-size:11px;font-weight:800;color:var(--or)}
+.wx-sp b{font:400 18px/1.15 var(--fd);color:var(--ink)}
+.wx-sp p{margin:0;font-size:12px;color:var(--mut)}
+.wx-sp a{font-weight:900;font-size:12px;color:var(--vi)}
+
+/* ===== ranking ===== */
+.rk{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,170px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 12px 10px;scroll-padding-left:10px;scrollbar-width:thin}
+.rk-i{scroll-snap-align:start}
+.rk-cv{position:relative;aspect-ratio:1;margin-right:14px}
+.rk-cv .vnl{position:absolute;inset:5%;transform:translateX(16%);animation:none}
+.rk-cv img{position:relative;width:100%;height:100%;border-radius:6px;display:block;box-shadow:3px 5px 12px rgba(42,14,37,.25)}
+.rk-pos{position:absolute;left:-6px;top:-6px;z-index:2;width:34px;height:34px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font:400 16px/1 var(--fd);box-shadow:0 3px 8px rgba(0,0,0,.25);border:2px solid var(--pa)}
+.rk-i h3{font-size:13px;font-weight:900;margin:10px 0 0;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-i p{margin:2px 0 0;font-size:12px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ===== noticias ===== */
+.nw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.nw-i{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:14px;align-items:center;background:var(--pa);border:1px solid var(--line);border-radius:14px;padding:14px}
+.nw-i small{font-size:11px;font-weight:900;color:var(--or)}
+.nw-i h3{font-size:15px;font-weight:800;line-height:1.3;margin:3px 0}
+.nw-i p{margin:0;font-size:12px;color:var(--mut)}
+.nw-i img{width:96px;height:96px;border-radius:10px;object-fit:cover}
+
+/* ===== app ===== */
+.ap{background:var(--ci);color:#fff;position:relative;overflow:hidden}
+.ap::before{content:"";position:absolute;right:-200px;top:50%;width:620px;height:620px;transform:translateY(-50%);border-radius:50%;background:repeating-radial-gradient(circle,rgba(255,255,255,.04) 0 1px,transparent 1px 7px);pointer-events:none}
+.ap .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center}
+.ap h2{font:400 clamp(24px,3.2vw,34px)/1.05 var(--fd);text-wrap:balance}
+.ap h2 em{font-style:normal;color:var(--am)}
+.ap p{color:rgba(255,255,255,.78);margin:10px 0 12px}
+.ap ul{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:6px;font-size:13px}
+.ap li{display:flex;gap:8px;align-items:center}
+.ap li::before{content:"";width:14px;height:14px;border-radius:50%;flex:none;background:radial-gradient(circle,var(--or) 0 3px,#1a1218 3px 5px,#3b2e39 5px)}
+.stores{display:flex;gap:10px;flex-wrap:wrap}
+.store{display:inline-flex;align-items:center;gap:10px;background:#000;border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 16px 8px 12px;color:#fff}
+.store:hover{border-color:var(--am)}
+.store svg{width:24px;height:24px;flex:none}
+.store small{display:block;font-size:10px;opacity:.8;line-height:1.1}
+.store b{display:block;font-size:16px;line-height:1.15}
+.phone{width:200px;aspect-ratio:9/18.5;border-radius:34px;background:#0b070a;padding:10px;box-shadow:0 0 0 2px #3b2e39,0 30px 60px rgba(0,0,0,.5);transform:rotate(4deg)}
+.ph-in{height:100%;border-radius:26px;background:radial-gradient(120% 70% at 50% 0%,var(--vi) 0%,var(--ci2) 60%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px;text-align:center}
+.ph-in .nvl{width:120px;height:21px;--l1:#fff;--l2:#fff;--l3:var(--vi)}
+.ph-in .vnl{width:118px;animation-duration:1.8s;animation-play-state:running}
+.ph-in b{font-size:13px;line-height:1.2}
+.ph-in .s{font-size:11px;color:rgba(255,255,255,.65)}
+.ph-play{width:46px;height:46px;border-radius:50%;background:var(--or);display:grid;place-items:center}
+.ph-play svg{width:20px;height:20px;margin-left:3px}
+
+/* ===== pedí tu clásico ===== */
+.pd{background:var(--or);color:#fff;position:relative;overflow:hidden}
+.pd::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 0% 50%,rgba(255,255,255,.07) 0 4deg,transparent 4deg 8deg);pointer-events:none}
+.pd .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.pd h2{font:400 clamp(22px,3vw,32px)/1.05 var(--fd)}
+.pd p{margin:6px 0 0;font-size:14px;color:rgba(255,255,255,.92)}
+.wa-fly{position:relative;display:inline-flex}
+.wa-fly .wa{position:relative;z-index:2;background:var(--ci);font-size:14px;padding:13px 22px}
+.wa-fly .wa:hover{background:var(--ci3)}
+.wa-fly .wa.sent{animation:waSent .45s ease}
+@keyframes waSent{30%{transform:scale(.93)}65%{transform:scale(1.05)}}
+.bub{position:absolute;right:14px;bottom:62%;z-index:1;background:#fff;color:var(--ink);font-size:12px;font-weight:700;line-height:1.2;padding:8px 10px 8px 12px;border-radius:16px 16px 4px 16px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.22);pointer-events:none;transform-origin:100% 100%;animation:bubFly 3.2s cubic-bezier(.2,.7,.3,1) forwards}
+.bub i{font-style:normal;color:#34b7f1;margin-left:6px;font-size:11px;letter-spacing:-2px}
+@keyframes bubFly{0%{opacity:0;transform:translate(0,14px) scale(.3)}14%{opacity:1;transform:translate(0,-8px) scale(1.04)}22%{transform:translate(0,-14px) scale(1)}72%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.85) rotate(var(--rot))}}
+
+/* ===== zaik ===== */
+.zk{background:#fff;color:#111;position:relative}
+.zk-tag{position:absolute;right:max(4vw,16px);top:12px;font-size:10px;font-weight:800;color:#8a8a90;border:1px solid #ddd;border-radius:99px;padding:2px 8px}
+.zk-h{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.zk-brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.zk-brand svg{width:104px;height:auto}
+.zk-brand p{margin:0;font-size:12px;color:#4a4a4f;line-height:1.35;border-left:1px solid #ddd;padding-left:16px}
+.zk-brand b{display:block;color:#111;font-size:14px}
+.zk-btn{background:#111;color:#fff;font-weight:800;font-size:12px;border-radius:99px;padding:10px 18px;white-space:nowrap}
+.zk-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(160px,200px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.zk-c{scroll-snap-align:start;border:1px solid #eee;border-radius:12px;overflow:hidden;background:#fff}
+.zk-c img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#f4f4f4}
+.zk-c div{padding:9px 11px 11px}
+.zk-c small{font-size:10px;font-weight:800;color:#fff;background:#111;border-radius:4px;padding:1px 6px}
+.zk-c h3{font-size:12px;font-weight:700;line-height:1.3;margin:4px 0 3px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.zk-c span{font-size:13px;font-weight:900}
+.zk-f{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;font-size:11px;color:#8a8a90;flex-wrap:wrap}
+
+/* ===== pie ===== */
+.ft{background:var(--vi);color:#fff;position:relative;overflow:hidden}
+.ft::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from -90deg at 50% 0%,rgba(255,255,255,.03) 0 5deg,transparent 5deg 10deg);pointer-events:none}
+.ft .wrap{position:relative;padding-top:34px;padding-bottom:calc(22px + var(--pl))}
+.ft .nvl{width:240px;height:41px;margin:0 auto 6px;--l1:#fff;--l2:#fff;--l3:var(--vi)}
+.ft-sl{text-align:center;margin:0 0 26px;font-weight:800;font-size:13px;color:var(--am)}
+.grp h4{font:400 13px/1 var(--fd);letter-spacing:.5px;text-align:center;margin:0 0 12px;color:rgba(255,255,255,.9)}
+.grp-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:0 auto}
+.grp-c{display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:12px;padding:10px 12px}
+.grp-c img{width:84px;height:44px;object-fit:contain;flex:none}
+.grp-c b{display:block;font-size:13px;line-height:1.2}
+.grp-c span{font-size:11px;color:var(--vi);font-weight:800}
+.grp-c span.nw0{color:var(--mut)}
+.ft-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:28px 0 20px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.ft-cols h4{margin:0 0 6px;font-size:12px;font-weight:900;color:var(--am)}
+.ft-cols p{margin:0 0 3px;font-size:13px;color:rgba(255,255,255,.9)}
+.ft-cols a:hover{text-decoration:underline}
+.ft-b{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:11px;color:rgba(255,255,255,.75);border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+
+/* ===== reproductor fijo ===== */
+.pl{position:fixed;left:0;right:0;bottom:0;z-index:50;height:var(--pl);background:rgba(31,10,27,.62);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-top:1px solid rgba(255,255,255,.14);box-shadow:0 -8px 30px rgba(0,0,0,.3);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:0 max(2vw,12px);color:#fff}
+.pl::before{content:"";position:absolute;inset:-30px;background:radial-gradient(40% 120% at 15% 50%,rgba(238,125,5,.45),transparent 70%),radial-gradient(40% 120% at 85% 50%,rgba(158,26,118,.6),transparent 70%);filter:blur(16px);opacity:.55;pointer-events:none}
+.pl>*{position:relative}
+.pl-l{display:flex;align-items:center;gap:12px}
+.pl-cv{position:relative;flex:none;width:56px;height:56px}
+.pl-cv .vnl{width:56px}
+.pl-cv .arm{width:26px;right:-6px;top:-4px}
+.pl-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pl-top .onair{padding:1px 8px 1px 6px;font-size:10px}
+.pl-st{font:400 15px/1.2 var(--fd)}
+.pl-pg{font-size:12px;color:rgba(255,255,255,.8);line-height:1.3;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pbtn{width:52px;height:52px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(238,125,5,.4)}
+.pbtn:hover{background:var(--or2)}
+.pbtn svg{width:24px;height:24px}
+.loading .pbtn svg,.loading .bplay .pi svg{animation:spin 1s linear infinite}
+.pl-r{display:flex;justify-content:flex-end;align-items:center;gap:4px}
+.vol{display:flex;align-items:center;gap:4px}
+.vol input{width:100px;accent-color:var(--or)}
+.pl .ib:hover{background:rgba(255,255,255,.1)}
+
+/* reproductor completo */
+.fp{position:fixed;inset:0;z-index:80;color:#fff;display:grid;place-items:center;overflow:auto}
+.fp-bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 15%,var(--vi) 0%,var(--ci2) 55%,var(--ci) 100%)}
+.fp-bg::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 38%,rgba(255,255,255,.04) 0 5deg,transparent 5deg 10deg)}
+.fp-x{position:absolute;top:12px;right:12px;z-index:2;color:#fff}
+.fp-x:hover{background:rgba(255,255,255,.1)}
+.fp-in{position:relative;text-align:center;padding:60px 20px 40px;display:flex;flex-direction:column;align-items:center;gap:8px;width:min(100%,460px)}
+.fp-in .dk{width:min(74vw,320px);margin-bottom:16px}
+.fp-in h2{font:400 clamp(24px,5vw,32px)/1.1 var(--fd);margin-top:8px}
+.fp-in p{margin:0;color:rgba(255,255,255,.75);font-size:13px}
+.fp-in .ctl{display:flex;align-items:center;gap:18px;margin-top:16px}
+.fp-in .pbtn{width:68px;height:68px}
+.fp-in .ib{color:#fff}
+.fp-in .ib:hover{background:rgba(255,255,255,.1)}
+
+.toast{position:fixed;left:50%;bottom:calc(var(--pl) + 14px);transform:translateX(-50%);z-index:90;background:var(--ink);color:#fff;font-size:13px;font-weight:700;border-radius:12px;padding:10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100vw - 32px);text-align:center}
+
+/* ===== páginas interiores ===== */
+.pg-h{background:var(--ci);color:#fff;padding:26px 0;position:relative;overflow:hidden}
+.pg-h::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 100% 50%,rgba(255,255,255,.04) 0 1px,transparent 1px 7px)}
+.pg-h .wrap{position:relative}
+.pg-h h2{font:400 clamp(24px,3.4vw,34px)/1.05 var(--fd)}
+.pg-h p{margin:6px 0 0;color:rgba(255,255,255,.75);font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.chip{font-weight:900;font-size:12px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--pa);min-height:36px}
+.chip.on{background:var(--vi);border-color:var(--vi);color:#fff}
+.pgl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pg-r{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start;background:var(--pa);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pg-r.now{border-color:var(--or);box-shadow:0 0 0 2px rgba(238,125,5,.2)}
+.pg-t{font:400 17px/1.2 var(--fd);color:var(--vi);white-space:nowrap}
+.pg-r h3{font-size:15px;font-weight:900;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pg-r p{margin:3px 0 0;font-size:13px;color:var(--mut)}
+.pgl .empty{color:var(--mut);padding:10px 0}
+.lst{background:var(--ci);color:#fff;border-radius:16px;padding:6px 18px}
+.rkl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rk-row{display:grid;grid-template-columns:30px 56px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--pa);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.rk-row .n{font:400 18px/1 var(--fd);color:var(--or);text-align:center}
+.rk-row img{width:56px;height:56px;border-radius:6px}
+.rk-row b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-row span{display:block;font-size:12px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tr{font-size:11px;font-weight:900;white-space:nowrap}
+.tr.up{color:#1f9a4a}.tr.dn{color:#c0392b}.tr.eq0{color:var(--mut)}
+
+/* anunciá */
+.ad-h{background:var(--vi);color:#fff;position:relative;overflow:hidden;padding:clamp(32px,5vw,60px) 0}
+.ad-h::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from -90deg at 50% 130%,rgba(246,178,60,.12) 0 5deg,transparent 5deg 10deg);pointer-events:none}
+.ad-h .wrap{position:relative}
+.ad-live{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.22);border-radius:99px;padding:5px 12px;font-size:12px;font-weight:800}
+.ad-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3ddc84;animation:blink 1.4s infinite}
+.ad-h h2{font:400 clamp(28px,4.4vw,46px)/1.05 var(--fd);margin:14px 0 8px;max-width:760px;text-wrap:balance}
+.ad-h h2 b{font-weight:400;color:var(--am)}
+.ad-h p{margin:0;color:rgba(255,255,255,.85);max-width:640px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px}
+.kpi b{display:block;font:400 clamp(24px,3vw,32px)/1.05 var(--fd);color:var(--am);white-space:nowrap}
+.kpi span{display:block;font-size:13px;font-weight:700;margin-top:4px}
+.kpi small{display:block;font-size:11px;color:rgba(255,255,255,.7);margin-top:4px}
+.ad-note{font-size:11px;color:rgba(255,255,255,.7);margin:12px 0 0}
+.fmts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fmt{background:var(--pa);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fmt i{width:38px;height:38px;border-radius:50%;background:var(--cr2);color:var(--vi);display:grid;place-items:center;margin-bottom:8px}
+.fmt i svg{width:19px;height:19px}
+.fmt h3{font-size:14px;font-weight:900}
+.fmt p{margin:4px 0 0;font-size:12px;color:var(--mut)}
+.pqs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pq{position:relative;background:var(--pa);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.pq.top{border:2px solid var(--or);box-shadow:0 14px 34px rgba(238,125,5,.16)}
+.pq .tag{position:absolute;top:-11px;left:20px;background:var(--or);color:#fff;font-size:11px;font-weight:900;border-radius:99px;padding:3px 10px}
+.pq h3{font:400 22px/1.1 var(--fd);color:var(--vi)}
+.pq ul{margin:12px 0 16px;padding:0;list-style:none;display:grid;gap:6px;font-size:13px;flex:1}
+.pq li{display:flex;gap:8px}
+.pq li::before{content:"♪";color:var(--or);font-weight:900}
+.pq .pr{font-size:11px;color:var(--mut);border-top:1px solid var(--line);padding-top:10px}
+.pq .pr b{display:block;font:400 20px/1.2 var(--fd);color:var(--ink)}
+.rep{display:flex;gap:16px;align-items:center;background:var(--cr2);border-radius:16px;padding:18px 20px}
+.rep svg{width:40px;height:40px;color:var(--vi);flex:none}
+.rep h3{font-size:15px;font-weight:900}
+.rep p{margin:3px 0 0;font-size:13px;color:var(--mut)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--pa);border:1px solid var(--line);border-radius:16px;padding:20px}
+.form label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:800}
+.form input,.form select,.form textarea{font-size:16px;font-weight:600;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;min-height:44px}
+.form textarea{min-height:84px;resize:vertical}
+.form .af-w{grid-column:1/-1}
+.af-send{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ct-c{background:var(--pa);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ct-c h3{font-size:14px;font-weight:900;color:var(--vi);margin-bottom:6px}
+.ct-c p{margin:0 0 4px;font-size:13px}
+.ct-c a{font-weight:800}
+
+/* ===== responsive ===== */
+@media(max-width:1000px){
+ .air{grid-template-columns:auto minmax(0,1fr)}
+ .air-b{grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
+ .cls{grid-template-columns:minmax(0,1fr)}
+ .fmts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grp-l{grid-template-columns:minmax(0,1fr);max-width:420px}
+ .ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:820px){.pqs,.ct{grid-template-columns:minmax(0,1fr)}.wx{grid-template-columns:minmax(0,1fr)}.nw{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+ :root{--pl:66px}
+ .hd-top .loc{display:none}
+ .hd-top .wrap{justify-content:center}
+ .hd-main .wrap{grid-template-columns:44px minmax(0,1fr) 44px;height:84px;gap:6px}
+ .menu-btn{display:grid;color:var(--vi)}
+ .hd-date{display:none}
+ .nv-logo{justify-self:center}
+ .nv-logo svg{width:min(56vw,230px)}
+ .hd .wa{width:44px;height:44px;padding:0;justify-content:center}
+ .hd .wa span{display:none}
+ .nav{display:none}
+ .tv-h{margin-bottom:10px}
+ .tvb.band{padding-top:16px}
+ .tv-ph{gap:8px}.tv-ph small{display:none}.tv-ph .pc{width:56px;height:56px}.tv-ph .pc svg{width:26px;height:26px}.tv-ph::after{height:12%}
+ .air{gap:12px 14px;padding:14px;margin-top:12px}
+ .air .dk{width:96px;border-radius:10px}
+ .air-a h1{font-size:19px;margin:6px 0 2px}
+ .air-meta{font-size:11px}
+ .bplay{margin-top:10px;font-size:13px;padding:5px 14px 5px 5px}
+ .bplay .pi{width:30px;height:30px}
+ .air-a .lbl-s,.air-a .sn{display:none}
+ .air-b .emi li:nth-child(n+3){display:none}
+ .air-b .lbl-s{margin-top:4px}
+ .cl-c{grid-template-columns:minmax(0,1fr);justify-items:start;gap:14px;padding:16px}
+ .slv{width:140px}
+ .pd .wrap{flex-direction:column;align-items:flex-start}
+ .bub{font-size:11px;right:auto;left:72%;bottom:28%;border-radius:16px 16px 16px 4px;transform-origin:0 100%}
+ .ap .wrap{grid-template-columns:minmax(0,1fr)}
+ .phone{width:170px;order:-1;justify-self:center}
+ .store{flex:1 1 140px;justify-content:center;padding:8px 10px}
+ .zk-brand p{border-left:0;padding-left:0}
+ .zk-row{grid-auto-columns:minmax(140px,46%)}
+ .nw-i{grid-template-columns:minmax(0,1fr) 76px}
+ .nw-i img{width:76px;height:76px}
+ .pl{grid-template-columns:minmax(0,1fr) auto auto;gap:6px;padding:0 4px 0 10px}
+ .pl-cv,.pl-cv .vnl{width:46px;height:46px}
+ .pl-cv .arm{width:22px}
+ .pl .hide-m{display:none}
+ .pbtn{width:46px;height:46px}
+ .pl-st{font-size:14px}
+ .pl-pg{-webkit-line-clamp:1}
+ .pg-r{grid-template-columns:minmax(0,1fr);gap:4px}
+ .rk-row{grid-template-columns:24px 46px minmax(0,1fr) auto;gap:10px}
+ .rk-row img{width:46px;height:46px}
+ .form{grid-template-columns:minmax(0,1fr);padding:16px}
+ .rep{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:480px){
+ .fmt{padding:12px}.fmt i{width:32px;height:32px}.fmt h3{font-size:13px}
+ .ft-cols{grid-template-columns:minmax(0,1fr);text-align:center}
+ .ft-b{justify-content:center;text-align:center}
+ .wx-days{gap:5px}.wx-day{padding:7px 2px}.wx-day span{font-size:12px}
+ .dc-big{font-size:52px}
+ .kpi{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){.vnl,.playing .eq b,.loading .pbtn svg,.nav a.nv-live::before,.vivo::before{animation:none!important}.arm{transition:none}.bub{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="nvN" fill-rule="evenodd" d="M24.3,323.6C15.4,320.7 6.8,313.0 2.7,304.2L0.5,299.5L0.5,165.5L0.5,31.5L2.8,26.6C6.2,19.0 11.2,13.7 18.2,10.0C23.6,7.1 25.7,6.5 33.2,6.2C43.2,5.7 49.0,7.3 56.1,12.5C59.3,14.8 79.0,40.2 126.5,103.5L192.5,191.2L193.0,111.4L193.5,31.5L195.8,26.3C199.1,19.1 207.9,10.9 215.5,8.1C224.0,4.9 237.1,5.4 244.8,9.4C251.8,13.0 257.6,18.9 260.9,25.9L263.5,31.5L263.5,165.0L263.5,298.5L260.8,304.2C257.3,311.8 251.0,318.4 244.1,321.7C239.2,324.2 237.3,324.5 229.0,324.5C220.6,324.5 218.8,324.2 213.2,321.6C209.2,319.7 205.4,317.0 202.7,314.0C200.4,311.4 169.9,271.2 135.0,224.7L71.5,140.1L71.0,219.3L70.5,298.5L67.9,304.1C64.2,312.0 58.9,317.4 51.3,321.2C45.9,323.8 43.4,324.4 36.7,324.7C31.6,324.9 26.9,324.5 24.3,323.6Z"/><path id="nvO" fill-rule="evenodd" d="M405.8,320.5C392.3,318.2 371.0,310.1 371.0,307.2C371.0,306.2 371.7,305.9 373.2,306.4C388.7,310.6 414.8,311.8 430.0,309.1C456.0,304.5 480.1,292.0 498.9,273.3C507.4,264.9 507.7,264.5 501.3,270.1C487.3,282.2 469.9,292.1 453.4,297.3C426.0,305.9 395.6,305.6 369.8,296.4C357.4,292.0 334.7,279.0 336.3,277.3C336.6,277.0 339.5,278.3 342.7,280.2C349.9,284.4 363.5,290.2 371.4,292.5C388.1,297.2 412.5,298.4 429.6,295.5C456.6,290.8 481.6,277.5 500.8,257.6C515.1,242.8 523.4,229.1 528.2,212.3C530.1,205.8 530.5,202.2 530.4,190.0C530.3,177.3 530.0,174.4 527.7,166.7C517.0,131.6 489.4,108.7 458.0,108.8C442.5,108.9 428.7,115.2 417.4,127.4C410.0,135.3 409.1,134.8 415.3,126.4C420.8,118.9 426.8,114.0 437.2,108.6C450.7,101.5 454.7,100.5 469.0,100.6C480.3,100.6 482.4,100.9 491.0,103.8C527.0,115.8 551.9,147.1 556.3,185.7C558.9,209.4 551.6,236.6 536.2,260.5C511.4,299.0 469.3,322.3 425.0,321.9C418.7,321.8 410.0,321.2 405.8,320.5ZM495.0,320.2C495.0,319.8 497.1,318.4 499.8,317.0C507.7,312.8 523.4,300.5 530.5,292.8C565.8,254.7 575.4,200.4 555.4,152.5C542.3,121.2 515.5,100.7 483.2,97.0C448.6,93.1 415.6,111.4 405.8,139.7C402.4,149.9 402.5,165.6 406.3,176.3C409.5,185.4 409.6,186.8 407.0,182.0C400.7,170.6 398.6,159.5 399.9,144.8C401.5,126.9 406.8,115.3 419.4,102.6C431.3,90.5 444.9,82.8 461.7,78.3C474.5,74.9 494.2,74.5 506.5,77.4C515.5,79.5 527.1,83.8 533.9,87.7C563.2,104.5 586.1,138.2 593.7,175.8C596.2,188.0 596.1,214.3 593.6,226.0C588.0,252.0 577.5,271.8 560.1,289.1C552.0,297.1 540.7,306.0 538.6,306.0C536.8,306.0 538.7,303.1 544.1,297.2C568.1,271.0 581.0,232.0 577.1,197.5C576.0,187.9 572.2,169.5 571.4,170.2C571.3,170.4 571.8,174.6 572.7,179.5C575.0,193.0 574.0,218.2 570.7,231.6C562.6,263.7 543.7,291.4 517.9,308.7C507.8,315.6 495.0,322.0 495.0,320.2ZM394.0,281.5C362.0,276.4 332.1,259.6 312.1,235.4C296.0,216.0 286.9,194.2 284.6,169.8C284.1,164.3 284.2,163.0 285.4,163.0C286.3,163.0 287.7,166.1 289.4,171.6C301.4,209.8 333.9,242.7 372.2,255.4C383.0,259.0 387.7,259.5 379.0,256.2C361.3,249.4 346.3,240.0 332.9,227.2C308.7,204.2 294.9,175.2 292.4,142.4C291.7,133.2 292.6,118.0 293.8,118.0C294.2,118.0 294.6,122.6 294.7,128.3C296.2,188.1 338.7,239.2 398.0,252.1C406.1,253.9 411.6,254.4 422.5,254.4C437.4,254.4 444.2,253.2 456.1,248.4C487.2,235.7 509.7,203.5 509.3,172.0C508.9,147.6 497.6,127.8 478.7,118.6C471.5,115.0 461.6,112.0 457.3,112.0C456.0,112.0 455.0,111.6 455.0,111.2C455.0,110.0 470.0,111.6 475.5,113.5C490.2,118.6 507.3,132.1 513.3,143.4C520.7,157.4 523.5,169.1 523.4,185.5C523.2,205.2 517.0,224.4 505.6,240.4C500.3,247.9 487.5,260.2 479.7,265.3C457.7,279.9 424.1,286.2 394.0,281.5ZM409.5,246.4C384.7,242.7 366.6,233.7 349.5,216.6C330.8,197.8 318.8,175.8 312.8,148.9C309.8,135.2 309.5,109.2 312.3,96.0C317.7,71.0 327.6,51.6 344.0,34.6C351.6,26.7 364.9,16.0 367.2,16.0C369.2,16.0 367.6,18.7 362.1,24.5C351.7,35.7 341.3,53.1 335.6,68.8C327.2,92.2 326.1,122.2 332.7,146.3C333.6,149.5 334.4,151.9 334.6,151.7C334.8,151.6 334.3,147.8 333.5,143.5C331.8,134.0 331.6,112.2 333.1,101.5C334.5,91.3 339.1,75.9 343.9,65.5C355.6,40.2 377.3,17.5 401.2,5.5C406.2,3.0 410.5,1.2 410.8,1.5C411.5,2.1 411.9,1.8 403.3,6.8C372.8,24.7 351.0,55.3 342.9,92.1C339.8,105.7 339.6,129.9 342.3,143.0C347.6,167.8 358.3,188.7 372.6,202.0C395.4,223.3 428.4,230.8 458.0,221.5C477.6,215.2 495.4,198.3 500.6,180.9C503.5,170.9 503.1,155.6 499.7,146.1C498.3,142.0 497.2,138.4 497.5,138.2C498.2,137.5 502.8,147.4 504.6,153.5C506.7,161.0 506.7,179.0 504.6,188.4C498.7,213.5 473.0,236.7 443.0,244.0C434.8,246.0 415.9,247.3 409.5,246.4ZM425.1,220.9C414.2,218.8 400.2,212.9 391.0,206.7C384.4,202.2 372.4,190.4 367.4,183.4C365.0,180.0 361.0,173.0 358.5,167.8C347.3,144.2 346.2,117.8 355.2,91.5C370.5,46.7 406.0,14.4 452.5,2.9C464.2,-0.0 486.7,-0.8 499.0,1.3C513.6,3.8 535.0,11.7 535.0,14.6C535.0,16.3 536.1,16.4 525.0,13.8C512.4,10.9 486.9,10.7 473.8,13.3C462.5,15.6 446.3,21.2 438.0,25.7C423.6,33.5 409.2,44.6 401.3,54.0C398.0,58.0 398.4,57.7 404.5,52.1C438.1,21.6 487.7,10.7 531.7,24.1C540.8,26.9 557.2,34.9 564.3,40.0C567.5,42.3 570.0,44.4 569.7,44.6C569.5,44.8 564.6,42.5 558.9,39.5C537.4,28.3 519.9,24.5 494.1,25.3C476.7,25.8 465.2,28.0 452.0,33.2C411.6,49.1 381.7,82.6 375.9,118.5C374.5,127.7 375.2,143.9 377.6,153.0C379.8,161.7 386.0,174.8 391.4,182.5C411.2,210.1 445.7,220.8 472.0,207.5C478.6,204.2 486.3,197.8 491.0,191.9C493.2,189.1 495.0,187.5 495.0,188.3C495.0,191.1 485.6,202.3 479.6,206.8C472.0,212.4 459.1,218.5 450.8,220.5C444.0,222.1 432.1,222.3 425.1,220.9ZM434.0,209.6C417.9,205.1 400.0,191.6 392.3,178.0C384.6,164.4 380.7,143.9 382.8,127.2C385.9,103.3 395.1,84.8 412.8,67.8C432.1,49.2 454.6,40.5 486.5,39.3C510.4,38.5 528.9,42.4 550.5,52.9C586.5,70.5 611.7,101.9 619.4,138.8C621.2,147.3 621.7,158.3 620.3,158.7C619.7,158.9 618.1,155.2 616.6,150.5C604.7,112.2 571.9,79.0 533.8,66.6C522.9,63.1 518.4,62.6 527.0,65.8C558.8,78.0 584.5,100.7 599.3,129.7C607.8,146.4 612.0,161.1 613.6,179.3C614.3,188.1 613.3,204.0 611.9,204.0C611.4,204.0 611.0,199.6 611.0,194.2C611.0,147.4 582.1,102.0 538.8,80.7C520.2,71.5 503.9,67.6 483.5,67.6C467.1,67.5 457.8,69.6 444.5,76.1C416.1,89.9 396.4,120.2 396.7,149.5C396.9,167.8 402.5,182.5 413.5,193.5C422.5,202.5 431.4,206.7 449.5,210.4C450.6,210.6 448.6,210.8 445.0,210.8C441.4,210.8 436.5,210.3 434.0,209.6Z"/><path id="nvV" fill-rule="evenodd" d="M742.5,323.7C733.2,320.6 725.8,314.5 721.8,306.6C720.7,304.4 695.2,246.6 665.3,178.0C627.0,90.6 610.4,51.4 609.3,46.5C605.7,29.2 613.6,13.7 628.9,7.9C636.6,5.0 651.3,5.5 658.0,8.9C663.8,11.9 670.6,18.4 673.2,23.5C674.4,25.7 692.4,68.4 713.2,118.5C734.1,168.5 751.4,209.8 751.8,210.2C752.2,210.6 769.8,170.1 790.9,120.2C812.1,70.3 830.4,27.3 831.7,24.7C835.0,18.1 840.4,12.3 846.4,9.2C851.1,6.7 852.5,6.5 863.0,6.5C873.5,6.5 874.9,6.7 879.6,9.2C885.6,12.4 891.4,18.5 894.4,24.9C896.0,28.5 896.5,31.4 896.5,38.5L896.5,47.5L840.6,175.5C809.9,245.9 784.0,305.1 783.0,307.0C780.2,312.4 773.1,319.0 767.0,321.8C760.5,324.9 748.8,325.7 742.5,323.7Z"/><path id="nvA" fill-rule="evenodd" d="M876.1,323.4C866.5,320.0 859.6,313.7 855.1,304.0C852.8,299.2 852.5,297.2 852.6,289.0L852.6,279.5L904.9,155.0C933.6,86.5 958.1,28.5 959.3,26.0C962.2,19.9 969.4,12.3 975.5,9.2C980.0,6.7 981.5,6.5 991.5,6.5C1001.5,6.5 1003.0,6.7 1007.5,9.2C1012.8,12.0 1019.8,18.8 1022.3,23.6C1025.3,29.4 1127.4,273.7 1129.2,279.5C1134.4,295.6 1126.4,314.3 1111.1,321.7C1106.2,324.1 1104.3,324.4 1096.0,324.5C1087.2,324.5 1085.9,324.2 1079.8,321.2C1068.4,315.6 1065.8,311.8 1055.1,285.1L1045.8,262.0L991.3,262.2L936.8,262.5L928.0,284.2C923.2,296.1 917.8,308.0 916.0,310.5C912.3,315.8 904.3,321.5 897.5,323.6C891.3,325.4 881.7,325.3 876.1,323.4ZM1019.0,196.2C1019.0,194.9 993.0,130.6 992.1,129.8C991.6,129.2 971.8,176.3 964.3,195.8C963.9,196.7 969.7,197.0 991.4,197.0C1006.6,197.0 1019.0,196.6 1019.0,196.2Z"/><path id="nvB" fill-rule="evenodd" d="M1221.3,323.0C1212.4,319.9 1205.8,314.0 1201.7,305.5C1200.4,302.8 1175.2,242.5 1145.9,171.5L1092.6,42.5L1092.6,34.5C1092.6,27.9 1093.0,25.5 1095.2,20.8C1098.7,13.3 1104.6,7.0 1111.7,3.4L1117.5,0.5L1386.0,0.3C1533.7,0.1 1708.7,0.4 1775.0,0.8L1895.5,1.5L1900.8,4.3C1907.8,8.0 1913.6,14.0 1916.9,20.9L1919.5,26.5L1919.8,161.7L1920.0,296.9L1917.9,302.7C1915.1,310.0 1907.6,318.1 1900.1,321.7L1894.5,324.5L1560.5,324.7C1235.4,324.9 1226.4,324.9 1221.3,323.0ZM1656.6,277.2C1662.2,274.3 1669.5,266.0 1671.4,260.3C1675.0,249.8 1672.6,238.2 1665.3,229.9C1658.8,222.7 1652.7,220.0 1643.0,220.0C1625.4,220.0 1613.0,232.4 1613.0,250.0C1613.0,262.5 1619.2,272.3 1630.4,277.7C1634.8,279.8 1636.6,280.1 1644.0,279.7C1650.2,279.5 1653.6,278.8 1656.6,277.2ZM1341.6,273.5C1348.8,270.6 1351.8,266.2 1385.4,210.1C1403.7,179.5 1419.6,152.2 1420.8,149.4C1424.4,140.9 1426.3,127.0 1425.7,115.0C1423.9,81.8 1405.3,57.7 1374.0,47.8C1367.5,45.8 1364.4,45.5 1351.5,45.5C1338.6,45.5 1335.5,45.8 1329.0,47.8C1312.5,53.0 1298.0,63.7 1289.1,77.4C1274.5,99.8 1273.3,132.4 1286.2,157.3C1294.3,173.1 1311.0,186.5 1328.5,191.5C1331.8,192.5 1334.7,193.4 1334.8,193.5C1335.0,193.7 1328.7,204.5 1320.8,217.6L1306.5,241.3L1306.2,249.4C1305.9,257.1 1306.0,257.8 1309.2,263.0C1315.9,274.0 1329.5,278.5 1341.6,273.5ZM1560.1,274.8C1565.6,273.2 1571.9,267.5 1574.6,261.6C1576.7,257.0 1577.0,255.1 1577.0,242.8L1577.0,229.0L1582.0,229.0C1590.9,229.0 1599.0,224.2 1603.7,216.2C1606.0,212.3 1606.4,210.5 1606.4,204.5C1606.2,190.2 1597.0,181.2 1582.2,181.0L1577.0,181.0L1577.0,122.8L1577.0,64.5L1574.6,59.4C1567.1,43.3 1546.2,40.3 1533.9,53.7C1528.2,59.9 1430.4,188.8 1428.3,192.9C1426.6,196.2 1426.0,199.0 1426.0,203.7C1426.0,214.2 1430.6,222.1 1439.3,226.5L1444.4,229.0L1485.6,229.0L1526.8,229.0L1527.2,243.2C1527.6,258.3 1528.2,260.4 1533.6,267.6C1538.7,274.5 1550.5,277.7 1560.1,274.8ZM1745.4,272.6C1750.8,269.5 1755.5,263.4 1757.0,257.9C1757.7,255.4 1757.9,221.0 1757.8,158.3C1757.5,67.0 1757.4,62.3 1755.6,59.0C1753.0,54.1 1749.2,50.2 1744.5,47.7C1740.7,45.6 1739.3,45.5 1713.5,45.5C1686.8,45.5 1686.4,45.5 1681.6,48.0C1670.5,53.4 1665.3,62.6 1666.2,75.1C1667.3,90.5 1678.9,100.0 1696.4,100.0C1700.5,100.0 1704.5,100.3 1705.4,100.6C1706.8,101.2 1707.0,108.9 1707.0,177.9C1707.0,262.1 1706.8,259.7 1713.0,267.2C1714.7,269.2 1718.4,272.0 1721.2,273.5C1725.8,275.8 1727.4,276.1 1733.6,275.7C1739.1,275.4 1741.9,274.7 1745.4,272.6ZM1484.2,192.0C1484.4,191.3 1524.7,138.0 1534.7,125.1C1535.7,123.8 1535.9,130.7 1536.0,158.2L1536.0,193.0L1509.9,193.0C1493.4,193.0 1484.0,192.6 1484.2,192.0ZM1343.8,145.8C1338.4,144.4 1331.7,138.0 1329.0,131.8C1327.1,127.4 1326.8,125.3 1327.2,118.0C1327.5,110.9 1328.1,108.6 1330.3,104.7C1335.1,96.5 1341.8,93.0 1352.4,93.0C1360.1,93.0 1365.5,95.4 1370.2,100.9C1374.6,106.0 1376.5,112.4 1376.4,121.2C1376.1,139.4 1361.4,150.5 1343.8,145.8Z"/><path id="nv9" fill-rule="evenodd" d="M1326.3,275.1C1319.7,274.0 1313.0,269.2 1309.2,263.0C1306.0,257.8 1305.9,257.1 1306.2,249.4L1306.5,241.3L1320.8,217.6C1328.7,204.5 1335.0,193.7 1334.8,193.5C1334.7,193.4 1331.8,192.5 1328.5,191.5C1305.2,184.9 1286.1,165.2 1280.0,141.6C1269.2,99.4 1289.7,60.1 1329.0,47.8C1335.5,45.8 1338.6,45.5 1351.5,45.5C1364.4,45.5 1367.5,45.8 1374.0,47.8C1398.9,55.7 1416.2,73.0 1423.0,97.0C1427.4,112.5 1426.4,136.0 1420.8,149.4C1419.6,152.2 1403.7,179.5 1385.4,210.1C1362.8,247.8 1350.8,266.8 1348.3,269.0C1342.2,274.4 1334.7,276.5 1326.3,275.1ZM1360.1,145.5C1366.5,143.2 1370.5,139.6 1373.6,133.5C1378.5,123.3 1377.1,108.9 1370.2,100.9C1365.5,95.4 1360.1,93.0 1352.4,93.0C1341.8,93.0 1335.1,96.5 1330.3,104.7C1328.1,108.6 1327.5,110.9 1327.2,118.0C1326.8,125.3 1327.1,127.4 1329.0,131.8C1334.2,144.0 1347.6,149.9 1360.1,145.5Z"/><path id="nv4" fill-rule="evenodd" d="M1541.2,273.4C1535.9,270.8 1532.8,267.5 1529.4,261.0C1528.0,258.2 1527.5,254.5 1527.2,243.2L1526.8,229.0L1485.6,229.0L1444.4,229.0L1439.3,226.5C1430.6,222.1 1426.0,214.2 1426.0,203.7C1426.0,199.0 1426.6,196.2 1428.3,192.9C1430.4,188.8 1528.2,59.9 1533.9,53.7C1546.2,40.3 1567.1,43.3 1574.6,59.4L1577.0,64.5L1577.0,122.8L1577.0,181.0L1582.2,181.0C1597.0,181.2 1606.2,190.2 1606.4,204.5C1606.4,210.5 1606.0,212.3 1603.7,216.2C1599.0,224.2 1590.9,229.0 1582.0,229.0L1577.0,229.0L1577.0,242.8C1577.0,255.1 1576.7,257.0 1574.6,261.6C1568.7,274.4 1553.7,279.7 1541.2,273.4ZM1536.0,158.2C1535.9,130.7 1535.7,123.8 1534.7,125.1C1524.7,138.0 1484.4,191.3 1484.2,192.0C1484.0,192.6 1493.4,193.0 1509.9,193.0L1536.0,193.0L1536.0,158.2Z"/><path id="nvD" fill-rule="evenodd" d="M1630.4,277.7C1619.2,272.3 1613.0,262.5 1613.0,250.0C1613.0,232.4 1625.4,220.0 1643.0,220.0C1652.7,220.0 1658.8,222.7 1665.3,229.9C1675.7,241.6 1675.7,258.4 1665.3,270.0C1658.8,277.2 1654.3,279.3 1644.0,279.7C1636.6,280.1 1634.8,279.8 1630.4,277.7Z"/><path id="nv1" fill-rule="evenodd" d="M1721.2,273.5C1718.4,272.0 1714.7,269.2 1713.0,267.2C1706.8,259.7 1707.0,262.1 1707.0,177.9C1707.0,108.9 1706.8,101.2 1705.4,100.6C1704.5,100.3 1700.5,100.0 1696.4,100.0C1678.9,100.0 1667.3,90.5 1666.2,75.1C1665.3,62.6 1670.5,53.4 1681.6,48.0C1686.4,45.5 1686.8,45.5 1713.5,45.5C1739.3,45.5 1740.7,45.6 1744.5,47.7C1749.2,50.2 1753.0,54.1 1755.6,59.0C1757.4,62.3 1757.5,67.0 1757.8,158.3C1757.9,221.0 1757.7,255.4 1757.0,257.9C1755.5,263.4 1750.8,269.5 1745.4,272.6C1741.9,274.7 1739.1,275.4 1733.6,275.7C1727.4,276.1 1725.8,275.8 1721.2,273.5Z"/><symbol id="nvLogo" viewBox="0 0 1920 326"><use href="#nvN" style="fill:var(--l1,#9E1A76)"/><use href="#nvO" style="fill:var(--l1,#9E1A76)"/><use href="#nvV" style="fill:var(--l1,#9E1A76)"/><use href="#nvA" style="fill:var(--l1,#9E1A76)"/><use href="#nvB" style="fill:var(--l2,#9E1A76)"/><use href="#nv9" style="fill:var(--l3,#EE7D05)"/><use href="#nv4" style="fill:var(--l3,#EE7D05)"/><use href="#nvD" style="fill:var(--l3,#EE7D05)"/><use href="#nv1" style="fill:var(--l3,#EE7D05)"/></symbol></defs></svg>
+<header class="hd" id="hd">
+ <div class="hd-top"><div class="wrap"><div class="soc" id="soc1"></div><div class="loc">Coronel Oviedo, Caaguazú · Paraguay · La radio de los clásicos</div></div></div>
+ <div class="hd-main"><div class="wrap">
+  <button class="ib menu-btn" data-act="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="hd-date" id="fecha"></div>
+  <a class="nv-logo" href="#inicio" data-act="logo" aria-label="Radio Nova 94.1 FM, inicio"><svg id="nvSvg" viewBox="-40 -40 2000 406" role="img" aria-label="Radio Nova 94.1 FM">
+<defs>
+ <clipPath id="hBclip"><rect id="hBr" x="1093" y="-10" width="830" height="350"/></clipPath>
+ <clipPath id="hShClip"><use href="#nvB"/></clipPath>
+ <linearGradient id="hShG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="hLab" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#F9A443"/><stop offset="1" stop-color="#EE7D05"/></radialGradient>
+</defs>
+<circle id="hW1" cx="452" cy="162" r="172" fill="none" stroke="#EE7D05" stroke-width="8" opacity="0"/>
+<circle id="hW2" cx="452" cy="162" r="172" fill="none" stroke="#9E1A76" stroke-width="5" opacity="0"/>
+<g id="hVin" opacity="0"><circle cx="452" cy="162" r="170" fill="#150a13"/><circle cx="452" cy="162" r="72" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="81" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="99" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="108" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="117" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="126" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="135" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="144" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="153" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="162" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><path d="M452 162L560 20A170 170 0 0 1 610 80Z" fill="#fff" opacity=".1"/><path d="M452 162L344 304A170 170 0 0 1 294 244Z" fill="#fff" opacity=".07"/><circle cx="452" cy="162" r="58" fill="url(#hLab)"/><circle cx="452" cy="162" r="7" fill="#150a13"/></g>
+<use id="hO" href="#nvO" style="fill:#9E1A76"/>
+<use id="hN" href="#nvN" style="fill:#9E1A76"/><use id="hV" href="#nvV" style="fill:#9E1A76"/><use id="hA" href="#nvA" style="fill:#9E1A76"/>
+<g clip-path="url(#hBclip)"><use id="hB" href="#nvB" style="fill:#9E1A76"/></g>
+<use id="h9" href="#nv9" style="fill:#EE7D05"/><use id="h4" href="#nv4" style="fill:#EE7D05"/><use id="hD" href="#nvD" style="fill:#EE7D05"/><use id="h1" href="#nv1" style="fill:#EE7D05"/>
+<g clip-path="url(#hShClip)"><rect id="hSh" x="-520" y="-20" width="380" height="370" fill="url(#hShG)" transform="skewX(-20)"/></g>
+</svg></a>
+  <a class="wa" id="waTop" target="_blank" rel="noopener"></a>
+ </div></div>
+ <div class="stripes"></div>
+</header>
+<nav class="nav" aria-label="Secciones"><div class="wrap" id="nav"></div></nav>
+<div class="drawer" id="drawer" hidden><div class="drawer-in" id="drawerIn"></div><div class="drawer-bg" data-act="menu-close"></div></div>
+
+<main>
+ <section data-view="inicio">
+  <div class="tvb band"><div class="wrap">
+   <div class="tv-h"><h2>Nova TV <span class="vivo">En vivo</span></h2><div class="led" id="led" aria-hidden="true"></div></div>
+   <div class="tv" id="tv"></div>
+   <div class="air">
+    <div class="dk"><div class="vnl"><div class="lb"><svg viewBox="285 1 335 321" aria-hidden="true"><use href="#nvO" style="fill:#9E1A76"/></svg></div></div><svg class="arm" viewBox="0 0 100 130" aria-hidden="true"><rect x="86" y="6" width="12" height="20" rx="3" fill="#4a3b46"/><circle cx="78" cy="18" r="13" fill="#2b2329" stroke="#9a8b95" stroke-width="2"/><circle cx="78" cy="18" r="5" fill="#d8ccd4"/><path d="M78 18L71 72Q68 96 46 110" fill="none" stroke="#e2d7de" stroke-width="5" stroke-linecap="round"/><rect x="31" y="104" width="22" height="13" rx="3" transform="rotate(34 42 110)" fill="#EE7D05"/></svg><span class="knob"></span><span class="rpm">33⅓</span></div>
+    <div class="air-a">
+     <span class="onair"><i class="eq"><b></b><b></b><b></b><b></b></i>Al aire</span>
+     <h1 id="nowProg"></h1>
+     <p class="air-meta" id="nowMeta"></p>
+     <button class="bplay" data-act="play"><span class="pi"></span><span class="lbl">Escuchar en vivo</span></button>
+     <p class="lbl-s">Sonando ahora</p>
+     <div class="sn"><img id="snCv" alt=""><div><b id="snT"></b><span id="snA"></span></div></div>
+    </div>
+    <div class="air-b">
+     <p class="lbl-s">Últimas emitidas</p>
+     <ul class="emi" id="emi3"></ul>
+     <a class="ver" href="#emitidas">Ver todas las emitidas →</a>
+     <p class="prev-note" id="emiNote"></p>
+    </div>
+   </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+   <div class="ttl-row"><div><h2 class="ttl">Clásicos de la semana</h2><p>Un clásico para cada día y una década que suena más fuerte cada semana.</p></div></div>
+   <div class="cls">
+    <article class="cl-c" id="clDia"></article>
+    <article class="dc" id="dcBox"></article>
+   </div>
+   <p class="note">Clásicos y décadas de ejemplo: en la versión final se cargan desde WordPress.</p>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+   <div class="ttl-row"><h2 class="ttl">Hoy en Coronel Oviedo</h2></div>
+   <section class="wx" aria-label="Clima">
+    <div>
+     <div class="wx-h"><h3>Clima en Coronel Oviedo</h3><small id="wxAct"></small></div>
+     <div class="wx-now"><span id="wxIc"></span><div><div class="wx-t" id="wxT"></div><div class="wx-d" id="wxD"></div></div></div>
+     <div class="wx-days" id="wxDays"></div>
+    </div>
+    <div class="wx-sp" id="wxSp"></div>
+   </section>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+   <div class="ttl-row"><div><h2 class="ttl">Los clásicos más pedidos</h2><p>Lo que más suena y más piden los oyentes de Nova.</p></div>
+    <div class="arrows"><button class="ib" data-act="rk-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ib" data-act="rk-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button><a class="more" href="#ranking">Ver ranking</a></div></div>
+   <div class="rk" id="rkHome" tabindex="0" aria-label="Ranking de clásicos"></div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+   <div class="ttl-row"><h2 class="ttl">Noticias</h2><a class="more" href="#noticias">Ver más notas</a></div>
+   <div class="nw" id="nwHome"></div>
+   <p class="note">Notas de ejemplo: en la versión final salen solas de las entradas que cargues en WordPress.</p>
+  </div></div>
+
+  <div class="ap band"><div class="wrap">
+   <div>
+    <h2>Los clásicos, <em>en tu bolsillo</em></h2>
+    <p>Descargá la app de Nova 94.1 y escuchanos donde estés, con un toque.</p>
+    <ul><li>Radio en vivo las 24 horas</li><li>Sigue sonando con la pantalla apagada</li><li>Pedidos y saludos por WhatsApp</li></ul>
+    <div class="stores"><a class="store" id="appAnd" data-store="android" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5l1.7-3a.4.4 0 0 0-.7-.4l-1.8 3a10.5 10.5 0 0 0-9.6 0l-1.8-3a.4.4 0 0 0-.7.4l1.7 3A9.6 9.6 0 0 0 2 17h20a9.6 9.6 0 0 0-4.4-7.5zM7.5 14.2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm9 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a> <a class="store" id="appIos" data-store="ios" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6a4.3 4.3 0 0 0-3.4-1.8c-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3a9.6 9.6 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.6zM14.1 5.6A4 4 0 0 0 15 2.5a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 3 3.4 3.4 0 0 0 2.8-1.3z"/></svg><span><small>Descargalo en</small><b>App Store</b></span></a></div>
+   </div>
+   <div class="phone" aria-hidden="true"><div class="ph-in"><svg class="nvl" viewBox="0 0 1920 326"><use href="#nvLogo"/></svg><div class="vnl"><div class="lb"><svg viewBox="285 1 335 321" aria-hidden="true"><use href="#nvO" style="fill:#9E1A76"/></svg></div></div><span class="onair"><i class="eq"><b></b><b></b><b></b><b></b></i>Al aire</span><b id="phProg">Clásicos Nova</b><span class="s">Coronel Oviedo<br>94.1 FM</span><span class="ph-play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+  </div></div>
+
+  <div class="pd band"><div class="wrap">
+   <div><h2>Pedí tu clásico</h2><p>Escribinos por WhatsApp: tu tema, tu saludo, tu dedicatoria. Te leemos al aire.</p></div>
+   <span class="wa-fly" id="waFly"><a class="wa" id="waCta" target="_blank" rel="noopener"></a></span>
+  </div></div>
+
+  <div class="zk band" aria-label="Publicidad de Zaik Tienda"><div class="wrap">
+   <span class="zk-tag">Publicidad</span>
+   <div class="zk-h"><div class="zk-brand"><svg viewBox="0 0 80.41 25.5" role="img" aria-label="Zaik"><g fill="#111"><polygon points="16.49 21.37 14.68 21.37 6.77 21.37 16.19 10.24 16.19 7.01 .24 7.01 .24 11.13 9.42 11.13 0 22.27 0 25.5 13.34 25.5 16.49 25.5 16.49 21.37"/><polygon points="40.42 25.5 37.26 18.46 32.1 7.01 26.77 7.01 21.22 19.38 18.48 25.5 21.64 25.5 24.08 25.5 29.43 12.76 34.72 25.5 37.26 25.5 40.42 25.5"/><path d="M77.08,19.52c-.72,0-1.33,.16-1.86,.46-.2,.11-.38,.24-.55,.4-.62,.57-.93,1.28-.93,2.13s.31,1.56,.93,2.13c.62,.57,1.42,.86,2.41,.86,.39,0,.74-.06,1.07-.15,.51-.14,.96-.37,1.33-.73,.62-.58,.93-1.32,.93-2.22,0-.82-.31-1.51-.93-2.06s-1.42-.82-2.41-.82Z"/><polygon points="47.76 25.5 47.76 7.01 47.6 7.01 42.4 7.01 42.4 17.36 42.4 25.5 45.56 25.5 47.6 25.5 47.76 25.5"/><polygon points="68.92 20.28 64.64 14.84 72.33 7.01 65.94 7.01 62.88 9.91 58.11 14.43 58.11 1.45 58.11 0 52.75 0 52.75 1.43 52.75 5.74 52.75 25.5 52.91 25.5 58.11 25.5 58.11 20.79 60.68 18.25 62.88 20.98 66.53 25.5 69.18 25.5 73.02 25.5 68.92 20.28"/></g></svg><p><b>Los más vendidos de Zaik</b>Ropa para hombre · Envíos a todo el país</p></div><a class="zk-btn" id="zkBtn" target="_blank" rel="noopener">Ver la tienda</a></div>
+   <div class="zk-row" id="zkRow" tabindex="0" aria-label="Productos de Zaik Tienda"></div>
+   <div class="zk-f"><span id="zkNote"></span><div class="arrows"><button class="ib" data-act="zk-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ib" data-act="zk-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+  </div></div>
+ </section>
+
+ <section data-view="programacion" hidden>
+  <div class="pg-h"><div class="wrap"><h2>Programación</h2><p id="pgSub">Lo que suena en Nova 94.1, día por día.</p></div></div>
+  <div class="band"><div class="wrap" style="max-width:900px">
+   <div class="chips" id="pgDia" role="tablist" aria-label="Día"></div>
+   <ul class="pgl" id="pgList"></ul>
+   <p class="note">Grilla de ejemplo: se reemplaza por la programación real de Nova.</p>
+  </div></div>
+ </section>
+
+ <section data-view="emitidas" hidden>
+  <div class="pg-h"><div class="wrap"><h2>Últimas emitidas</h2><p>Los últimos temas que sonaron en Nova 94.1.</p></div></div>
+  <div class="band"><div class="wrap" style="max-width:820px">
+   <div class="lst"><ul class="emi" id="emiAll"></ul></div>
+   <p class="note" id="emiNote2"></p>
+  </div></div>
+ </section>
+
+ <section data-view="ranking" hidden>
+  <div class="pg-h"><div class="wrap"><h2>Los clásicos más pedidos</h2><p>Ordenados por lo que más suena y lo que más piden los oyentes.</p></div></div>
+  <div class="band"><div class="wrap" style="max-width:820px">
+   <ol class="rkl" id="rkList"></ol>
+   <p class="note">Ranking de ejemplo.</p>
+  </div></div>
+ </section>
+
+ <section data-view="noticias" hidden>
+  <div class="pg-h"><div class="wrap"><h2>Noticias</h2><p>Lo último de Nova 94.1 y de Coronel Oviedo.</p></div></div>
+  <div class="band"><div class="wrap"><div class="nw" id="nwAll"></div><p class="note">Notas de ejemplo.</p></div></div>
+ </section>
+
+ <section data-view="publicidad" hidden>
+  <div class="ad-h"><div class="wrap">
+   <span class="ad-live" id="adLive" hidden></span>
+   <h2 id="adTtl"></h2>
+   <p>FM 94.1 en Coronel Oviedo, y por internet, la app y Nova TV para todo el mundo. Llegá a los oyentes que crecieron con estos clásicos.</p>
+   <div class="kpis" id="adKpis"></div>
+   <p class="ad-note" id="adNote"></p>
+  </div></div>
+  <div class="band"><div class="wrap">
+   <div class="ttl-row"><h2 class="ttl">Dónde aparece tu marca</h2></div>
+   <div class="fmts" id="adFmts"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+   <div class="ttl-row"><h2 class="ttl">Paquetes</h2></div>
+   <div class="pqs" id="adPqs"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+   <div class="rep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><h3>Reporte mensual para cada anunciante</h3><p>Cada mes te mandamos cuántas veces se vio tu banner en la web y cuántas personas hicieron clic, para que veas lo que rinde tu inversión.</p></div></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap" style="max-width:820px">
+   <div class="ttl-row"><h2 class="ttl">Pedí tu propuesta</h2></div>
+   <form class="form" id="adForm" novalidate>
+    <label>Tu nombre<input id="afNom" autocomplete="name"></label>
+    <label>Comercio o empresa<input id="afCom" autocomplete="organization"></label>
+    <label>Rubro<input id="afRub" placeholder="Ej.: ropa, farmacia, taller"></label>
+    <label>Te interesa<select id="afPaq"><option>No sé todavía, quiero asesoramiento</option></select></label>
+    <label class="af-w">Mensaje (opcional)<textarea id="afMsg" placeholder="Contanos qué querés promocionar"></textarea></label>
+    <div class="af-w af-send"><a class="wa" id="afSend" target="_blank" rel="noopener"></a><span class="note" style="margin:0">Se abre WhatsApp con tu mensaje listo para enviar.</span></div>
+   </form>
+  </div></div>
+ </section>
+
+ <section data-view="contacto" hidden>
+  <div class="pg-h"><div class="wrap"><h2>Contacto</h2><p>Saludos, pedidos, avisos y publicidad.</p></div></div>
+  <div class="band"><div class="wrap"><div class="ct" id="ctList"></div></div></div>
+ </section>
+</main>
+
+<footer class="ft"><div class="wrap">
+ <svg class="nvl" viewBox="0 0 1920 326" role="img" aria-label="Radio Nova 94.1 FM"><use href="#nvLogo"/></svg>
+ <p class="ft-sl">La radio de los clásicos</p>
+ <div class="grp"><h4>Medios del Grupo Guairá</h4><div class="grp-l" id="grpList"></div></div>
+ <div class="ft-cols" id="ftCols"></div>
+ <div class="ft-b" id="ftB"></div>
+</div></footer>
+
+<div class="pl" id="pl">
+ <div class="pl-l">
+  <button class="pl-cv" data-act="open" aria-label="Abrir reproductor"><div class="vnl"><div class="lb"><svg viewBox="285 1 335 321" aria-hidden="true"><use href="#nvO" style="fill:#9E1A76"/></svg></div></div><svg class="arm" viewBox="0 0 100 130" aria-hidden="true"><rect x="86" y="6" width="12" height="20" rx="3" fill="#4a3b46"/><circle cx="78" cy="18" r="13" fill="#2b2329" stroke="#9a8b95" stroke-width="2"/><circle cx="78" cy="18" r="5" fill="#d8ccd4"/><path d="M78 18L71 72Q68 96 46 110" fill="none" stroke="#e2d7de" stroke-width="5" stroke-linecap="round"/><rect x="31" y="104" width="22" height="13" rx="3" transform="rotate(34 42 110)" fill="#EE7D05"/></svg></button>
+  <div><div class="pl-top"><span class="pl-st">Nova 94.1 FM</span><span class="onair"><i class="eq"><b></b><b></b><b></b><b></b></i>Al aire</span></div><div class="pl-pg" id="plPg"></div></div>
+ </div>
+ <button class="pbtn" data-act="play" aria-label="Reproducir"><span class="pi"></span></button>
+ <div class="pl-r">
+  <div class="vol hide-m"><button class="ib" data-act="mute" aria-label="Silenciar"></button><input type="range" id="vol" min="0" max="100" value="80" aria-label="Volumen"></div>
+  <button class="ib hide-m" data-act="share" aria-label="Compartir"></button>
+  <button class="ib" data-act="open" aria-label="Ver reproductor completo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 15l6-6 6 6"/></svg></button>
+ </div>
+</div>
+
+<div class="fp" id="full" hidden role="dialog" aria-modal="true" aria-label="Reproductor en vivo">
+ <div class="fp-bg"></div>
+ <button class="ib fp-x" data-act="close" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
+ <div class="fp-in">
+  <div class="dk"><div class="vnl"><div class="lb"><svg viewBox="285 1 335 321" aria-hidden="true"><use href="#nvO" style="fill:#9E1A76"/></svg></div></div><svg class="arm" viewBox="0 0 100 130" aria-hidden="true"><rect x="86" y="6" width="12" height="20" rx="3" fill="#4a3b46"/><circle cx="78" cy="18" r="13" fill="#2b2329" stroke="#9a8b95" stroke-width="2"/><circle cx="78" cy="18" r="5" fill="#d8ccd4"/><path d="M78 18L71 72Q68 96 46 110" fill="none" stroke="#e2d7de" stroke-width="5" stroke-linecap="round"/><rect x="31" y="104" width="22" height="13" rx="3" transform="rotate(34 42 110)" fill="#EE7D05"/></svg><span class="knob"></span><span class="rpm">33⅓</span></div>
+  <span class="onair"><i class="eq"><b></b><b></b><b></b><b></b></i>Al aire</span>
+  <h2 id="fullPg"></h2>
+  <p>Radio Nova · 94.1 FM · La radio de los clásicos</p>
+  <p id="fullNext"></p>
+  <div class="ctl">
+   <button class="ib" data-act="mute" aria-label="Silenciar"></button>
+   <button class="pbtn" data-act="play" aria-label="Reproducir"><span class="pi"></span></button>
+   <button class="ib" data-act="share" aria-label="Compartir"></button>
+  </div>
+ </div>
+</div>
+
+<div class="toast" id="toast" hidden role="status"></div>
+<audio id="au" preload="none"></audio>
+<script>/* logo animado: la O de NOVA es un vinilo que gira */
+{
+  const S = document.getElementById("nvSvg"); if (S) {
+  const $i = id => document.getElementById(id);
+  const E = { vin:$i("hVin"), O:$i("hO"), N:$i("hN"), V:$i("hV"), A:$i("hA"), Br:$i("hBr"), d9:$i("h9"), d4:$i("h4"), dD:$i("hD"), d1:$i("h1"), sh:$i("hSh"), w1:$i("hW1"), w2:$i("hW2") };
+  const CX = 452, CY = 162;
+  const clamp = x => x < 0 ? 0 : x > 1 ? 1 : x;
+  const prog = (t, a, b) => clamp((t - a) / (b - a));
+  const outCubic = x => 1 - Math.pow(1 - x, 3);
+  const outExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+  const outBack = (x, s) => { s = s || 1.7; const c = s + 1; return x <= 0 ? 0 : 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+  const at = (s, x, y) => `translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})`;
+  const DIG = [[E.d9,1350,163,850],[E.d4,1515,163,930],[E.dD,1640,250,1010],[E.d1,1725,163,1090]];
+  const LET = [[E.N,132,250],[E.V,753,350],[E.A,991,450]];
+  let ang = 0, vel = 0, entering = false, raf = 0, t0 = null, last = 0, visible = true;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function render(t) {
+    const pv = outBack(prog(t, 0, 480), 1.4), fv = 1 - prog(t, 950, 1450);
+    E.vin.setAttribute("opacity", (t < 950 ? Math.min(1, t / 120) : fv).toFixed(3));
+    E.vin.setAttribute("transform", at(Math.max(.001, pv * (1 - .06 * prog(t, 950, 1450))), CX, CY) + ` rotate(${t * .9} ${CX} ${CY})`);
+    LET.forEach(([el, cx, d]) => { const p = prog(t, d, d + 460), e = outBack(p, 1.6);
+      el.setAttribute("opacity", Math.min(1, p * 2.5).toFixed(3));
+      el.setAttribute("transform", `translate(0 ${(1 - outCubic(p)) * 70}) ` + at(.55 + .45 * e, cx, 300)); });
+    E.Br.setAttribute("width", (830 * outCubic(prog(t, 600, 1060))).toFixed(1));
+    DIG.forEach(([el, cx, cy, d]) => { const p = prog(t, d, d + 320);
+      el.setAttribute("opacity", p > 0 ? 1 : 0); el.setAttribute("transform", at(Math.max(.001, outBack(p, 2.2)), cx, cy)); });
+    const po = prog(t, 650, 1550);
+    E.O.setAttribute("opacity", Math.min(1, prog(t, 650, 900) * 1.1).toFixed(3));
+    ang = -600 * (1 - outExpo(po));
+    E.O.setAttribute("transform", `rotate(${ang.toFixed(2)} ${CX} ${CY}) ` + at(1.22 - .22 * outCubic(po), CX, CY));
+    const ps = prog(t, 1450, 2050);
+    E.sh.setAttribute("x", (-520 + 2600 * ps).toFixed(0));
+    [[E.w1, 1300], [E.w2, 1480]].forEach(([w, d]) => { const p = prog(t, d, d + 800);
+      w.setAttribute("r", (172 + 150 * outCubic(p)).toFixed(1)); w.setAttribute("opacity", (p > 0 && p < 1 ? .7 * (1 - p) : 0).toFixed(3)); });
+  }
+  const FIN = 2400;
+  function loop(now) {
+    if (entering) {
+      if (t0 === null) t0 = now;
+      const t = now - t0; render(Math.min(t, FIN));
+      if (t >= FIN) { entering = false; ang = 0; vel = 0; last = now; }
+    } else if (!reduce) {
+      const dt = Math.min(.05, (now - last) / 1000); last = now;
+      const target = document.body.classList.contains("playing") ? 200 : 16;   // grados por segundo: 200 ≈ 33 rpm
+      vel += (target - vel) * Math.min(1, dt * 1.6);
+      ang = (ang + vel * dt) % 360;
+      E.O.setAttribute("transform", `rotate(${ang.toFixed(2)} ${CX} ${CY})`);
+    }
+    raf = (visible && !document.hidden) || entering ? requestAnimationFrame(loop) : 0;
+  }
+  const kick = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); } };
+  window.novaLogoPlay = () => { if (reduce) { render(FIN); return; } entering = true; t0 = null; render(0); kick(); };
+  try { new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(S); } catch (e) {}
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
+  window.novaLogoPlay();
+  }
+}
+</script>
+<script>
+{
+/* ================= CONFIGURACIÓN ================= */
+const CFG = {
+  nombre: "Radio Nova", corto: "Nova", frec: "94.1 FM", lema: "La radio de los clásicos", zona: "America/Asuncion",
+  ciudad: "Coronel Oviedo", lat: -25.4167, lon: -56.45,
+  stream: "https://server5.hostipy.com:2020/stream/8014/stream",          // señal Shoutcast (panel Hostipy, puerto 8014)
+  info: "https://server5.hostipy.com:2020/AudioPlayer/8014/playerInfo",   // oyentes conectados y tema sonando (permite CORS)
+  tvHls: "https://tvdatta.com:3012/live/novalive.m3u8",                   // Nova TV (widget tvdatta "nova")
+  historial: "",         // en el tema de WordPress: "/wp-json/nova/v1/emitidas"
+  whatsapp: "595986941942",
+  redes: { facebook: "https://www.facebook.com/radionovafm941", instagram: "https://www.instagram.com/radionovafm941" },
+  apps: { android: "https://play.google.com/store/apps/details?id=com.locucionar.radionova941", ios: "https://apps.apple.com/us/app/radio-nova-fm-94-1/id6692609286" },
+  comercial: { tels: [], mail: "", direccion: "Coronel Oviedo, Caaguazú · Paraguay" },
+  grupo: [
+    { n:"Radio Colmenar 92.5 FM", url:"https://radiocolmenar.com.py/", logo:"logo3d.png" },
+    { n:"Radio Guairá 840 AM", url:"https://www.radioguaira.com/", logo:"guaira.png" },
+    { n:"Favorita FM 105.5", url:"", logo:"favorita.png" }
+  ],
+  zaik: {
+    tienda: "https://zaiktienda.com/",
+    api: "https://zaiktienda.com/wp-json/wc/store/v1/products?orderby=popularity&per_page=10",
+    productos: [
+      { n:"Boxer Pack x3 Calvin Klein", p:120000, u:"boxer-pack-x3-calvin-klein", img:"zaik/p1.jpg", tag:"Nuevo" },
+      { n:"Camisa Estampa Good Day Resort", p:180000, u:"camisa-estampa-good-day-resort", img:"zaik/p2.jpg" },
+      { n:"Camisa Slim Manga Corta Malla", p:205000, u:"camisa-slim-manga-corta-malla", img:"zaik/p3.jpg" },
+      { n:"Remera Polo Comfort Turín Lino", p:185000, u:"remera-polo-comfort-manga-corta-turin-lino", img:"zaik/p4.jpg" },
+      { n:"Remera Polo Slim Suedini Texturizado", p:185000, u:"remera-polo-slim-manga-corta-suedini-texturizado", img:"zaik/p5.jpg" },
+      { n:"Remera Oversize Roku Gorilla Club", p:180000, u:"remera-oversize-roku-gorilla-club", img:"zaik/p6.jpg", tag:"Roku" },
+      { n:"Camisa Lino Manga Corta Cuello Abierto", p:195000, u:"camisa-lino-manga-corta-cuello-abierto", img:"zaik/p7.jpg" },
+      { n:"Remera Oversize Dólar Face", p:180000, u:"remera-oversize-dolar-face", img:"zaik/p8.jpg", tag:"Roku" }
+    ]
+  },
+  clima: {   // Open-Meteo (gratis); en la web publicada se actualiza solo
+    act: "2026-11-28T23:30", t: 21.9, st: 25.2, hum: 92, viento: 5.0, cod: 0,
+    dias: [ { f:"2026-11-28", cod:51, max:28.8, min:19.6, ll:65 }, { f:"2026-11-29", cod:51, max:31.6, min:20.1, ll:49 },
+            { f:"2026-11-30", cod:95, max:32.6, min:23.2, ll:77 }, { f:"2026-12-01", cod:96, max:31.7, min:22.9, ll:85 } ]
+  },
+  audiencia: { facebook: 16384, fbFecha: "2026-11-28", oyentes: null, minMostrar: 25 },   // oyentes: en vivo desde playerInfo; se muestran desde 25
+  paquetes: [
+    { n:"Básico", items:["Spots al aire en la programación","Mención en redes de la radio"], pr:"Consultar" },
+    { n:"Presencia", top:true, items:["Todo lo del Básico","Banner en el reproductor de la web","\"Presentado por\" en un programa","Publicación en Facebook de la radio"], pr:"Consultar" },
+    { n:"Total", items:["Todo lo de Presencia","Clima de Coronel Oviedo con tu marca","Nota patrocinada en la web","Galería de tus productos en la portada","Mención en Nova TV"], pr:"Consultar" }
+  ],
+  prog: [   // grilla de ejemplo
+    { dias:[1,2,3,4,5], ini:"06:00", fin:"09:00", nombre:"Despertar Clásico", con:"", desc:"Noticias, clima y clásicos para arrancar el día." },
+    { dias:[1,2,3,4,5], ini:"09:00", fin:"12:00", nombre:"Mañana Retro", con:"", desc:"Los clásicos de los 70, 80 y 90 que nunca pasan de moda." },
+    { dias:[1,2,3,4,5], ini:"12:00", fin:"14:00", nombre:"Mediodía Nova", con:"", desc:"Saludos y pedidos por WhatsApp." },
+    { dias:[1,2,3,4,5], ini:"14:00", fin:"18:00", nombre:"Tarde de Clásicos", con:"", desc:"Pop, rock y baladas en inglés y en español." },
+    { dias:[1,2,3,4,5], ini:"18:00", fin:"22:00", nombre:"Noche de Baladas", con:"", desc:"Baladas románticas para cerrar el día." },
+    { dias:[6], ini:"08:00", fin:"12:00", nombre:"Sábado Disco", con:"", desc:"Lo mejor de la música disco y los enganchados." },
+    { dias:[0], ini:"08:00", fin:"12:00", nombre:"Domingo en Español", con:"", desc:"Clásicos del rock y el pop en español." }
+  ],
+  clasicos: [   // clásico del día (rota solo cada día)
+    { t:"Take On Me", a:"a-ha", y:1985, d:"Su video dibujado a lápiz ganó seis premios MTV en 1986." },
+    { t:"Hotel California", a:"Eagles", y:1976, d:"Ganó el Grammy a Grabación del Año en 1978." },
+    { t:"Billie Jean", a:"Michael Jackson", y:1983, d:"Es parte de Thriller, el álbum más vendido de la historia." },
+    { t:"Bohemian Rhapsody", a:"Queen", y:1975, d:"Dura casi seis minutos y no tiene estribillo." },
+    { t:"De música ligera", a:"Soda Stereo", y:1990, d:"Del álbum Canción animal, uno de los himnos del rock en español." },
+    { t:"Livin' on a Prayer", a:"Bon Jovi", y:1986, d:"Del álbum Slippery When Wet." },
+    { t:"Every Breath You Take", a:"The Police", y:1983, d:"Del último álbum de la banda, Synchronicity." }
+  ],
+  decadas: {
+    "70": { sub:"Disco, rock y baladas de los setenta", l:[["Dancing Queen","ABBA",1976],["Stayin' Alive","Bee Gees",1977],["Hotel California","Eagles",1976],["Y.M.C.A.","Village People",1978],["I Will Survive","Gloria Gaynor",1978]] },
+    "80": { sub:"Pop, rock y sintetizadores de los ochenta", l:[["Billie Jean","Michael Jackson",1983],["Take On Me","a-ha",1985],["Sweet Child o' Mine","Guns N' Roses",1987],["Like a Prayer","Madonna",1989],["Persiana americana","Soda Stereo",1986]] },
+    "90": { sub:"Rock, pop y baladas de los noventa", l:[["Smells Like Teen Spirit","Nirvana",1991],["Losing My Religion","R.E.M.",1991],["Wonderwall","Oasis",1995],["Zombie","The Cranberries",1994],["Livin' la Vida Loca","Ricky Martin",1999]] }
+  },
+  ranking: [
+    { t:"Hotel California", a:"Eagles", tr:0 }, { t:"Billie Jean", a:"Michael Jackson", tr:2 },
+    { t:"Total Eclipse of the Heart", a:"Bonnie Tyler", tr:-1 }, { t:"Careless Whisper", a:"George Michael", tr:1 },
+    { t:"Dancing Queen", a:"ABBA", tr:-2 }, { t:"De música ligera", a:"Soda Stereo", tr:3 },
+    { t:"Africa", a:"Toto", tr:0 }, { t:"Livin' on a Prayer", a:"Bon Jovi", tr:-1 },
+    { t:"Every Breath You Take", a:"The Police", tr:1 }, { t:"The Lady in Red", a:"Chris de Burgh", tr:-3 }
+  ],
+  noticias: [
+    { cat:"La radio", t:"Nova 94.1 estrena web: escuchanos y mirá Nova TV desde el celular", f:"2026-11-28" },
+    { cat:"Clásicos", t:"Década de la semana: elegí qué década querés escuchar más", f:"2026-11-26" },
+    { cat:"Comunidad", t:"Pedí tu clásico y mandá tu saludo por WhatsApp al 0986 941942", f:"2026-11-24" },
+    { cat:"La radio", t:"Descargá la app de Nova 94.1 para Android y iPhone", f:"2026-11-20" }
+  ],
+  senalReal: true,   // true en GitHub Pages / WordPress: suenan la TV y la radio, clima y oyentes en vivo
+  vistaPrevia: true,
+  version: "v1.0 · vista previa"
+};
+/* ================================================= */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const IC = {
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',
+  load:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3a9 9 0 1 1-9 9"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>',
+  vol:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>',
+  mute:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>',
+  wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm4.6 12.4c-.2.6-1.2 1.1-1.7 1.2-.4 0-1 .1-3-.8-2.5-1.1-4-3.6-4.2-3.8-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.7 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2z"/></svg>',
+  instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>',
+  facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v7h4v-7h3l1-4h-4V8z"/></svg>'
+};
+const DIAS = ["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
+const VIEWS = ["inicio","programacion","emitidas","ranking","noticias","publicidad","contacto"];
+const NAV = [["inicio","Inicio"],["en-vivo","En vivo"],["programacion","Programación"],["emitidas","Emitidas"],["ranking","Ranking"],["noticias","Noticias"],["publicidad","Publicidad"],["contacto","Contacto"]];
+const au = $("#au");
+let playing = false, pgDia = 0, toastT = 0, dcSel = null;
+try { const v = localStorage.getItem("nova_vol"); if (v !== null) $("#vol").value = v; } catch (e) {}
+
+function ahora() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:CFG.zona,weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  return { d: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday), m: (+p.hour % 24) * 60 + +p.minute };
+}
+const min = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
+const fin = t => t === "24:00" ? 1440 : min(t);
+const progDe = d => CFG.prog.filter(p => p.dias.includes(d)).sort((a,b)=>min(a.ini)-min(b.ini));
+function alAire() {
+  const n = ahora(), hoy = progDe(n.d);
+  const p = hoy.find(x => n.m >= min(x.ini) && n.m < fin(x.fin));
+  return { n, p: p || { nombre: "Clásicos Nova", con: "", desc: "Los clásicos de siempre, las 24 horas.", ini: "", fin: "" }, resto: hoy.filter(x => min(x.ini) > n.m) };
+}
+const hoyPY = () => new Date().toLocaleDateString("sv-SE", { timeZone: CFG.zona });
+const diaDelAnio = () => { const f = new Date(hoyPY() + "T12:00:00"); return Math.floor((f - new Date(f.getFullYear(), 0, 1)) / 864e5); };
+
+/* ===== arte: fundas de vinilo setentosas ===== */
+const PAL = ["#9E1A76","#EE7D05","#F6B23C","#2A0E25","#C2449F","#FFF4E2"];
+function arte(i) {
+  const k = i % 4, a = PAL[i % 3 === 0 ? 0 : i % 3 === 1 ? 1 : 4], b = PAL[(i + 2) % 3 === 0 ? 2 : 3];
+  let g = "";
+  if (k === 0) { g = `<rect width="300" height="300" fill="${a}"/>` + Array.from({length:18},(_,j)=>`<path d="M150 330L${150+420*Math.cos((j*20)*Math.PI/180)} ${330-420*Math.sin((j*20)*Math.PI/180)}L${150+420*Math.cos((j*20+10)*Math.PI/180)} ${330-420*Math.sin((j*20+10)*Math.PI/180)}Z" fill="#fff" opacity=".12"/>`).join("") + `<circle cx="150" cy="300" r="110" fill="${b}"/><circle cx="150" cy="300" r="70" fill="#FFF4E2" opacity=".9"/>`; }
+  else if (k === 1) { g = `<rect width="300" height="300" fill="#FFF4E2"/>` + ["#9E1A76","#EE7D05","#F6B23C"].map((c,j)=>`<path d="M-60 ${260-j*44}L360 ${40-j*44}v36L-60 ${296-j*44}z" fill="${c}"/>`).join("") + `<circle cx="226" cy="230" r="34" fill="#2A0E25"/>`; }
+  else if (k === 2) { g = `<rect width="300" height="300" fill="#2A0E25"/>` + [130,104,78,52,26].map((r,j)=>`<circle cx="${110+i*13%80}" cy="150" r="${r}" fill="${j%2?"#2A0E25":a}"/>`).join("") + `<rect y="250" width="300" height="50" fill="#F6B23C"/>`; }
+  else { g = `<rect width="300" height="300" fill="${b === "#2A0E25" ? "#5A1446" : "#2A0E25"}"/><circle cx="150" cy="170" r="96" fill="#EE7D05"/>` + [0,1,2,3,4].map(j=>`<rect y="${178+j*20}" width="300" height="${6+j*2}" fill="${b === "#2A0E25" ? "#5A1446" : "#2A0E25"}"/>`).join("") + `<rect y="270" width="300" height="30" fill="#9E1A76"/>`; }
+  return "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">${g}</svg>`);
+}
+const VNL = $(".dk .vnl").outerHTML;   // vinilo con la espiral de Nova en la etiqueta
+const TAPA = (() => {   // tapa cuadrada: vinilo con la espiral (reproductor del sistema y "sonando ahora")
+  const o = document.getElementById("nvO").getAttribute("d");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#2A0E25"/><path d="M0 330h400v70H0z" fill="#9E1A76"/><path d="M0 318h400v6H0z" fill="#EE7D05"/><path d="M0 306h400v6H0z" fill="#F6B23C"/><circle cx="200" cy="175" r="140" fill="#150a13"/>${[125,112,99,86,73].map(r=>`<circle cx="200" cy="175" r="${r}" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/>`).join("")}<circle cx="200" cy="175" r="56" fill="#EE7D05"/><g transform="translate(200 175) scale(.15) translate(-452 -162)"><path d="${o}" fill="#9E1A76" fill-rule="evenodd"/></g><text x="200" y="378" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="34" fill="#fff">NOVA 94.1</text></svg>`;
+  return "data:image/svg+xml," + encodeURIComponent(svg);
+})();
+const fechaTxt = f => new Date(f+"T12:00:00").toLocaleDateString("es-PY",{day:"numeric",month:"long",year:"numeric"});
+const waTxt = n => n.replace(/^595(\d{3})(\d{3})(\d{3})$/,'0$1 $2$3');
+const waLink = txt => `https://wa.me/${CFG.whatsapp}${txt ? "?text=" + encodeURIComponent(txt) : ""}`;
+const miles = n => Math.round(n).toLocaleString("es-PY").replace(/,/g,".");
+const gs = n => miles(n) + " Gs.";
+
+function renderEstructura() {
+  $("#fecha").innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>` + esc(new Date().toLocaleDateString("es-PY",{timeZone:CFG.zona,weekday:"long",day:"numeric",month:"long"}));
+  const soc = Object.entries(CFG.redes).map(([k,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${k}">${IC[k]}</a>`).join("");
+  $("#soc1").innerHTML = soc;
+  ["#waTop","#waCta"].forEach(s => { const a = $(s); a.href = waLink("¡Hola Nova! Quiero pedir un clásico: "); a.innerHTML = IC.wa + "<span>" + (s === "#waCta" ? "Pedir por WhatsApp" : "WhatsApp") + "</span>"; a.setAttribute("aria-label","WhatsApp de Nova"); });
+  $("#nav").innerHTML = NAV.map(([h,t])=>`<a href="#${h}" class="${h==="en-vivo"?"nv-live":""}">${t}</a>`).join("");
+  $("#drawerIn").innerHTML = `<button class="ib" data-act="menu-close" aria-label="Cerrar menú" style="align-self:flex-end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><svg class="nvl" viewBox="0 0 1920 326" role="img" aria-label="Radio Nova 94.1 FM"><use href="#nvLogo"/></svg>` + NAV.map(([h,t])=>`<a class="dl" href="#${h}">${t}</a>`).join("") + `<div class="soc" style="margin-top:12px">${soc}</div>`;
+  $$("[data-act=share]").forEach(b => b.innerHTML = IC.share);
+  [["#appAnd","android"],["#appIos","ios"]].forEach(([s,k]) => { $(s).href = CFG.apps[k]; });
+  $("#led").innerHTML = Array.from({length:9},()=>"<i></i>").join("");
+  $("#rkHome").innerHTML = CFG.ranking.map((r,i)=>`<article class="rk-i"><div class="rk-cv">${VNL}<img src="${arte(i)}" alt=""><span class="rk-pos">${i+1}</span></div><h3>${esc(r.t)}</h3><p>${esc(r.a)}</p></article>`).join("");
+  $("#rkList").innerHTML = CFG.ranking.map((r,i)=>{ const tr = r.tr>0?`<span class="tr up">▲ ${r.tr}</span>`:r.tr<0?`<span class="tr dn">▼ ${-r.tr}</span>`:`<span class="tr eq0">= igual</span>`; return `<li class="rk-row"><span class="n">${i+1}</span><img src="${arte(i)}" alt=""><div><b>${esc(r.t)}</b><span>${esc(r.a)}</span></div>${tr}</li>`; }).join("");
+  const nw = (n,i) => `<article class="nw-i"><div><small>${esc(n.cat)}</small><h3>${esc(n.t)}</h3><p>${esc(fechaTxt(n.f))}</p></div><img src="${arte(i+5)}" alt=""></article>`;
+  $("#nwHome").innerHTML = CFG.noticias.slice(0,4).map(nw).join("");
+  $("#nwAll").innerHTML = CFG.noticias.map(nw).join("");
+  const c = CFG.comercial, wa = `<a href="${waLink()}" target="_blank" rel="noopener">${esc(waTxt(CFG.whatsapp))}</a>`;
+  const tels = c.tels.map(t=>`<p><a href="tel:${esc(t.replace(/\s/g,""))}">${esc(t)}</a></p>`).join("");
+  $("#ctList").innerHTML = `<div class="ct-c"><h3>WhatsApp de la radio</h3><p>${wa}</p><p>Saludos, pedidos de clásicos y avisos.</p></div><div class="ct-c"><h3>Publicidad</h3>${tels}${c.mail?`<p><a href="mailto:${esc(c.mail)}">${esc(c.mail)}</a></p>`:""}<p><a href="#publicidad" style="color:var(--vi)">Anunciá con nosotros →</a></p></div><div class="ct-c"><h3>Dónde estamos</h3><p>${esc(c.direccion)}</p><p>${esc(CFG.nombre)} · ${esc(CFG.frec)}</p><p><a href="${esc(CFG.redes.facebook)}" target="_blank" rel="noopener">Facebook</a> · <a href="${esc(CFG.redes.instagram)}" target="_blank" rel="noopener">Instagram</a></p></div>`;
+  $("#ftCols").innerHTML = `<div><h4>WhatsApp de la radio</h4><p>${wa}</p></div><div><h4>Publicidad</h4><p><a href="#publicidad">Anunciá con nosotros →</a></p>${tels}</div><div><h4>Seguinos</h4><p><a href="${esc(CFG.redes.facebook)}" target="_blank" rel="noopener">Facebook</a></p><p><a href="${esc(CFG.redes.instagram)}" target="_blank" rel="noopener">Instagram</a></p></div><div><h4>Dónde estamos</h4><p>${esc(c.direccion)}</p></div>`;
+  $("#grpList").innerHTML = CFG.grupo.map(g=> g.url ? `<a class="grp-c" href="${esc(g.url)}" target="_blank" rel="noopener"><img src="${esc(g.logo)}" alt="${esc(g.n)}"><div><b>${esc(g.n)}</b><span>Visitar su web ↗</span></div></a>` : `<div class="grp-c"><img src="${esc(g.logo)}" alt="${esc(g.n)}"><div><b>${esc(g.n)}</b><span class="nw0">En el dial</span></div></div>`).join("");
+  $("#ftB").innerHTML = `<span>© ${new Date().getFullYear()} ${esc(CFG.nombre)} ${esc(CFG.frec)} · Grupo Guairá · ${esc(CFG.version)}</span><div class="soc">${soc}</div>`;
+}
+
+/* ===== clásico del día y década de la semana ===== */
+function renderClasicos() {
+  const c = CFG.clasicos[diaDelAnio() % CFG.clasicos.length], hoy = new Date(hoyPY() + "T12:00:00").toLocaleDateString("es-PY",{weekday:"long",day:"numeric",month:"long"});
+  $("#clDia").innerHTML = `<div class="slv">${VNL}<img src="${arte(diaDelAnio())}" alt=""></div><div><p class="cl-k">Clásico del día · ${esc(hoy)}</p><h3>${esc(c.t)}</h3><p class="cl-a">${esc(c.a)} · ${c.y}</p><p class="cl-d">${esc(c.d)}</p><a class="wa" href="${waLink("¡Hola Nova! Pasen " + c.t + " de " + c.a + " 🎶")}" target="_blank" rel="noopener">${IC.wa}<span>Pedilo por WhatsApp</span></a></div>`;
+  const ks = Object.keys(CFG.decadas), sem = Math.floor(diaDelAnio() / 7), deLaSemana = ks[sem % ks.length];
+  if (!dcSel) dcSel = deLaSemana;
+  const d = CFG.decadas[dcSel];
+  $("#dcBox").innerHTML = `<div class="dc-h"><p>${dcSel === deLaSemana ? "Década de la semana" : "También suenan"}</p><div class="dc-tabs" role="tablist" aria-label="Década">${ks.map(k=>`<button role="tab" aria-selected="${k===dcSel}" class="${k===dcSel?"on":""}" data-act="dc" data-k="${k}">${k}s</button>`).join("")}</div></div><div class="dc-big">${dcSel}s</div><p class="dc-sub">${esc(d.sub)}</p><ol>${d.l.map(x=>`<li><div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div><i>${x[2]}</i></li>`).join("")}</ol>`;
+}
+
+function renderAhora() {
+  const { n, p, resto } = alAire();
+  let sig = resto[0];
+  if (!sig) for (let k = 1; k <= 7 && !sig; k++) sig = progDe((n.d + k) % 7)[0];
+  $("#nowProg").textContent = p.nombre; $("#phProg").textContent = p.nombre;
+  $("#nowMeta").textContent = (p.ini ? p.ini + " a " + p.fin : "Las 24 horas") + (p.con ? " · con " + p.con : "") + (sig ? " · Después: " + sig.nombre + " (" + sig.ini + ")" : "");
+  $("#fullPg").textContent = p.nombre;
+  $("#fullNext").textContent = sig ? "Después: " + sig.nombre + " (" + sig.ini + ")" : "";
+  progActual = p;
+  renderEmit();
+}
+function renderBotones(loading) {
+  document.body.classList.toggle("playing", playing);
+  document.body.classList.toggle("loading", !!loading);
+  $$("[data-act=play] .pi").forEach(s => s.innerHTML = loading ? IC.load : playing ? IC.pause : IC.play);
+  $$("[data-act=play]").forEach(b => b.setAttribute("aria-label", playing ? "Pausar" : "Reproducir"));
+  $$(".bplay .lbl").forEach(l => l.textContent = playing ? "Pausar" : "Escuchar en vivo");
+  $$("[data-act=mute]").forEach(b => { b.innerHTML = au.muted || +$("#vol").value === 0 ? IC.mute : IC.vol; });
+}
+function renderProg() {
+  const orden = [1,2,3,4,5,6,0];
+  $("#pgDia").innerHTML = orden.map(d=>`<button class="chip ${d===pgDia?"on":""}" role="tab" aria-selected="${d===pgDia}" data-act="pg-dia" data-d="${d}">${DIAS[d]}</button>`).join("");
+  const lista = progDe(pgDia), n = ahora();
+  $("#pgList").innerHTML = lista.length ? lista.map(p => { const vivo = pgDia===n.d && n.m>=min(p.ini) && n.m<fin(p.fin); return `<li class="pg-r ${vivo?"now":""}"><span class="pg-t">${esc(p.ini)} – ${esc(p.fin)}</span><div><h3>${esc(p.nombre)}${vivo?'<span class="onair">Al aire</span>':""}</h3><p>${p.con?"Con "+esc(p.con)+" · ":""}${esc(p.desc)}</p></div></li>`; }).join("") : `<li class="empty">Sin programas cargados para este día: suenan los clásicos de Nova las 24 horas.</li>`;
+}
+
+/* ===== sonando ahora y emitidas =====
+   Formato: [{hora:"23:32", cancion:"Take On Me", artista:"a-ha"}], la más nueva primero */
+let hist = [], progActual = null;
+const NO_MUSICA = /artistica|artística|jingle|cortina|tanda|spot|identificaci|separador|promo/i;
+const esCancion = x => x && x.cancion && x.artista && !NO_MUSICA.test(x.cancion + " " + x.artista);
+const DEMO = [["Take On Me","a-ha"],["Hotel California","Eagles"],["Careless Whisper","George Michael"],["De música ligera","Soda Stereo"],["Dancing Queen","ABBA"],["Africa","Toto"],["Total Eclipse of the Heart","Bonnie Tyler"],["Every Breath You Take","The Police"],["Persiana americana","Soda Stereo"],["Billie Jean","Michael Jackson"],["The Lady in Red","Chris de Burgh"],["Wonderwall","Oasis"]];
+let demoI = 0;
+const horaPY = d => new Intl.DateTimeFormat("es-PY",{timeZone:CFG.zona,hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
+function demoInicial() { const t = Date.now(); hist = DEMO.slice(0,10).map((x,i)=>({ cancion:x[0], artista:x[1], hora: horaPY(new Date(t - i*4*60000)) })); demoI = 10; }
+function demoTick() { const x = DEMO[demoI++ % DEMO.length]; hist.unshift({ cancion:x[0], artista:x[1], hora: horaPY(new Date()) }); hist = hist.slice(0,10); }
+const idx = s => [...s].reduce((a,c)=>a+c.charCodeAt(0),0);
+async function cargarEmitidas() {
+  if (CFG.historial && CFG.senalReal) {
+    try { const l = await (await fetch(CFG.historial, { cache: "no-store" })).json(); hist = (Array.isArray(l) ? l : []).filter(esCancion).slice(0,10); } catch (e) {}
+  } else if (CFG.senalReal) {
+    try {   // playerInfo de Hostipy: "Artista - Tema" cuando Dinesat empiece a mandar los títulos
+      const r = await (await fetch(CFG.info, { cache: "no-store" })).json();
+      if (typeof r.connections === "number") { CFG.audiencia.oyentes = r.connections; CFG.audiencia.vivo = true; renderPublicidad(); }
+      const np = String(r.nowplaying || "").trim(), m = np.split(" - ");
+      const x = m.length >= 2 ? { artista: m[0].trim(), cancion: m.slice(1).join(" - ").trim() } : null;
+      if (esCancion(x) && (!hist[0] || hist[0].cancion !== x.cancion)) { x.hora = horaPY(new Date()); hist.unshift(x); hist = hist.slice(0,10); }
+    } catch (e) {}
+  } else if (hist.length) demoTick(); else demoInicial();
+  renderEmit();
+}
+function renderEmit() {
+  const a = hist[0], p = progActual;
+  const fila = (x, i) => `<li class="${i===0?"now":""}"><span class="n">${i===0?"▶":"♪"}</span><span><b>${esc(x.cancion)}</b><small>${esc(x.artista)}</small></span><span class="h">${i===0?"Sonando":esc(x.hora)}</span></li>`;
+  if (a) {
+    $("#snT").textContent = a.cancion; $("#snA").textContent = a.artista; $("#snCv").src = arte(idx(a.cancion));
+    $("#emi3").innerHTML = hist.slice(1,4).map((x,i)=>fila(x,i+1)).join("");
+    $("#emiAll").innerHTML = hist.map(fila).join("");
+  } else {
+    $("#snT").textContent = p ? p.nombre : "Clásicos Nova"; $("#snA").textContent = CFG.nombre + " " + CFG.frec; $("#snCv").src = TAPA;
+    $("#emi3").innerHTML = $("#emiAll").innerHTML = '<li><span class="n">♪</span><span><b>Todavía no hay canciones registradas</b><small>Se completan solas cuando la radio envía los títulos</small></span><span></span></li>';
+  }
+  const nota = (CFG.senalReal && !hist.length) ? "Los nombres de los temas van a aparecer acá cuando la radio empiece a enviarlos desde Dinesat." : !CFG.senalReal ? "Temas de ejemplo: cambian solos cada 20 segundos para mostrar cómo se actualiza." : "";
+  $("#emiNote").textContent = nota; $("#emiNote2").textContent = nota;
+  $("#plPg").textContent = a ? "♪ " + a.cancion + " – " + a.artista : (p ? p.nombre : "");
+  if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: a ? a.cancion : (p ? p.nombre : CFG.nombre), artist: a ? a.artista : CFG.nombre + " " + CFG.frec, album: CFG.nombre + " " + CFG.frec, artwork: [{ src: TAPA, sizes: "400x400", type: "image/svg+xml" }] }); } catch (e) {} }
+  renderBotones();
+}
+
+function renderZaik() {
+  const z = CFG.zaik; $("#zkBtn").href = z.tienda;
+  $("#zkRow").innerHTML = z.productos.map(x=>`<a class="zk-c" href="${esc(x.url || (z.tienda + "product/" + x.u + "/"))}" target="_blank" rel="noopener"><img src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy"><div>${x.tag?`<small>${esc(x.tag)}</small>`:""}<h3>${esc(x.n)}</h3><span>${esc(gs(x.p))}</span></div></a>`).join("");
+  $("#zkNote").textContent = z.vivo ? "Los más vendidos de zaiktienda.com, actualizados en vivo." : "Productos y precios tomados de zaiktienda.com. En el tema de WordPress se actualizan solos.";
+}
+let zkPausa = false;
+function zkMover(dir) {
+  const r = $("#zkRow"), card = r.querySelector(".zk-c"); if (!card) return;
+  const paso = card.getBoundingClientRect().width + 14;
+  if (dir > 0 && r.scrollLeft + r.clientWidth >= r.scrollWidth - 4) r.scrollTo({ left: 0, behavior: "smooth" });
+  else r.scrollBy({ left: dir * paso, behavior: "smooth" });
+}
+
+/* ===== clima ===== */
+const WX = c => c===0?["Despejado","sol"]:c<=2?["Parcialmente nublado","solnube"]:c===3?["Nublado","nube"]:c<=48?["Niebla","nube"]:c<=57?["Llovizna","lluvia"]:c<=67?["Lluvia","lluvia"]:c<=77?["Nieve","nube"]:c<=82?["Chaparrones","lluvia"]:["Tormenta","tormenta"];
+const WI = {
+  sol:'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="9" fill="#F6B23C"/><g stroke="#EE7D05" stroke-width="3" stroke-linecap="round"><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5"/></g></svg>',
+  luna:'<svg viewBox="0 0 48 48"><path d="M30 8a16 16 0 1 0 10 26A14 14 0 0 1 30 8z" fill="#F6B23C"/><circle cx="12" cy="12" r="1.6" fill="#C2449F"/><circle cx="40" cy="14" r="1.2" fill="#C2449F"/></svg>',
+  solnube:'<svg viewBox="0 0 48 48"><circle cx="18" cy="17" r="8" fill="#F6B23C"/><path d="M15 38h20a8 8 0 0 0 0-16 11 11 0 0 0-21 3 6.5 6.5 0 0 0 1 13z" fill="#e9dbe4"/></svg>',
+  nube:'<svg viewBox="0 0 48 48"><path d="M13 36h22a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 1 15z" fill="#d9c8d3"/></svg>',
+  lluvia:'<svg viewBox="0 0 48 48"><path d="M13 30h22a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 1 15z" fill="#d9c8d3"/><g stroke="#9E1A76" stroke-width="3" stroke-linecap="round"><path d="M17 35l-2 6M25 35l-2 6M33 35l-2 6"/></g></svg>',
+  tormenta:'<svg viewBox="0 0 48 48"><path d="M13 30h22a9 9 0 0 0 0-18 12 12 0 0 0-23 3 7.5 7.5 0 0 0 1 15z" fill="#b9a6b3"/><path d="M25 30l-6 9h5l-3 7 9-11h-5l3-5z" fill="#EE7D05"/></svg>'
+};
+const diaCorto = (f, i) => i===0 ? "Hoy" : DIAS[new Date(f+"T12:00:00").getDay()];
+function renderClima() {
+  const c = CFG.clima, [txt, ic0] = WX(c.cod), h = +c.act.slice(11,13), noche = h >= 19 || h < 6;
+  const ic = noche && ic0 === "sol" ? "luna" : ic0;
+  $("#wxIc").innerHTML = WI[ic];
+  $("#wxT").textContent = Math.round(c.t) + "°";
+  $("#wxD").textContent = `${txt} · Sensación ${Math.round(c.st)}° · Humedad ${c.hum}% · Viento ${Math.round(c.viento)} km/h`;
+  $("#wxAct").textContent = "Actualizado a las " + c.act.slice(11,16);
+  $("#wxDays").innerHTML = c.dias.map((d,i)=>{ const [t2, ic2] = WX(d.cod); return `<div class="wx-day" title="${esc(t2)}"><b>${diaCorto(d.f,i)}</b>${WI[ic2]}<span>${Math.round(d.max)}° <i>${Math.round(d.min)}°</i></span><small>Lluvia ${d.ll}%</small></div>`; }).join("");
+  $("#wxSp").innerHTML = `<small>Clima presentado por</small><b>Tu marca acá</b><p>El clima de ${esc(CFG.ciudad)} que la gente mira todos los días, con tu nombre y tu logo.</p><a href="#publicidad">Anunciá con nosotros →</a>`;
+}
+
+/* ===== anunciá con nosotros ===== */
+const AD_IC = {
+  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16h18"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>',
+  bag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+  doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></svg>',
+  fb:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v7h4v-7h3l1-4h-4V8z"/></svg>',
+  tv:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M12 18v3"/></svg>'
+};
+function renderPublicidad() {
+  const a = CFG.audiencia, hayOy = a.vivo && a.oyentes >= a.minMostrar;
+  $("#adLive").hidden = !hayOy; if (hayOy) $("#adLive").textContent = `${miles(a.oyentes)} oyentes escuchando por internet ahora`;
+  $("#adTtl").innerHTML = `Tu marca, escuchada en todo el mundo <b>las 24 horas</b>`;
+  const k = [
+    [miles(a.facebook), "seguidores en Facebook", "Dato del " + new Date(a.fbFecha + "T12:00:00").toLocaleDateString("es-PY",{day:"numeric",month:"long",year:"numeric"})],
+    ["24 h", "al aire todos los días", "Clásicos de los 70, 80 y 90"],
+    ["4", "formas de escucharnos", "FM 94.1, web, app y Nova TV"],
+    ["2", "apps oficiales", "Google Play y App Store"]
+  ];
+  if (hayOy) k.splice(1, 0, [miles(a.oyentes), "oyentes por internet en este momento", "Medido en vivo · solo internet, no incluye la FM"]);
+  $("#adKpis").innerHTML = k.slice(0,4).map(x=>`<div class="kpi"><b>${esc(x[0])}</b><span>${esc(x[1])}</span><small>${esc(x[2])}</small></div>`).join("");
+  $("#adNote").textContent = hayOy ? "Oyentes actualizados en vivo desde el servidor de la radio." : "";
+  const F = [
+    ["mic","Spots y menciones al aire","Tu aviso en la tanda o leído en vivo por el locutor, en FM, internet y app."],
+    ["web","Banner en el reproductor","Visible en todas las páginas de la web, mientras la gente escucha."],
+    ["star","\"Presentado por\" en un programa","Tu marca junto al programa que está al aire, en la web y al aire."],
+    ["sun","Clima patrocinado",`El clima de ${CFG.ciudad} que la gente consulta todos los días, con tu nombre.`],
+    ["bag","Galería de tus productos","Tus productos pasando en la portada, con link directo a tu tienda o WhatsApp."],
+    ["doc","Nota patrocinada","Una nota sobre tu negocio en la web, que queda publicada y aparece en Google."],
+    ["fb","Publicación en Facebook",`Llegá a los ${miles(a.facebook)} seguidores de la página de la radio.`],
+    ["tv","Mención en Nova TV","Tu marca en la transmisión de video en vivo de la radio."]
+  ];
+  $("#adFmts").innerHTML = F.map(f=>`<article class="fmt"><i>${AD_IC[f[0]]}</i><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></article>`).join("");
+  $("#adPqs").innerHTML = CFG.paquetes.map(p=>`<article class="pq ${p.top?"top":""}">${p.top?'<span class="tag">El más elegido</span>':""}<h3>${esc(p.n)}</h3><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul><div class="pr">Precio mensual<b>${esc(p.pr)}</b></div></article>`).join("");
+  const sel = $("#afPaq"); if (sel.options.length === 1) CFG.paquetes.forEach(p => sel.insertAdjacentHTML("beforeend", `<option>Paquete ${esc(p.n)}</option>`));
+  armarWA();
+}
+function armarWA() {
+  const v = id => $(id).value.trim();
+  const txt = `¡Hola Nova! Quiero anunciar.\nNombre: ${v("#afNom")||"-"}\nComercio: ${v("#afCom")||"-"}\nRubro: ${v("#afRub")||"-"}\nMe interesa: ${v("#afPaq")}${v("#afMsg")?"\nMensaje: "+v("#afMsg"):""}`;
+  const a = $("#afSend"); a.href = waLink(txt); a.innerHTML = IC.wa + "<span>Enviar por WhatsApp</span>";
+}
+
+/* ===== Nova TV ===== */
+function tvReal() {
+  $("#tv").innerHTML = `<video id="tvv" muted autoplay playsinline></video><button class="tv-snd" id="tvSnd" data-act="tv-snd" aria-label="Activar sonido de la TV">${IC.mute}<span>Activar sonido</span></button><button class="tv-fs" id="tvFs" data-act="tv-fs" aria-label="Ver la TV en pantalla completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button class="tv-play" id="tvPlay" data-act="tv-play" aria-label="Reanudar Nova TV en vivo" hidden>${IC.play}</button><div class="tv-off" id="tvOff" hidden>Nova TV no está transmitiendo en este momento.</div>`;
+  const v = $("#tvv"), caida = () => { $("#tvOff").hidden = false; };
+  const arrancar = () => { v.play().catch(() => { $("#tvPlay").hidden = false; }); };
+  if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = CFG.tvHls; v.addEventListener("loadedmetadata", arrancar); v.addEventListener("error", caida); }
+  else {
+    const sc = document.createElement("script"); sc.src = "https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js";
+    sc.onload = () => { if (!window.Hls || !Hls.isSupported()) return caida();
+      const h = new Hls({ liveSyncDurationCount: 3 }); window.tvHlsInst = h; h.loadSource(CFG.tvHls); h.attachMedia(v);
+      h.on(Hls.Events.MANIFEST_PARSED, arrancar); h.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) caida(); }); };
+    sc.onerror = caida; document.head.appendChild(sc);
+  }
+  v.addEventListener("playing", () => { $("#tvOff").hidden = true; $("#tvPlay").hidden = true; });
+  v.addEventListener("pause", () => { setTimeout(() => { if (v.paused) $("#tvPlay").hidden = false; }, 400); });
+  v.addEventListener("webkitendfullscreen", () => setTimeout(tvReanudar, 300));   // iPhone: al cerrar el reproductor propio
+  v.addEventListener("dblclick", tvPantalla);
+  ["fullscreenchange","webkitfullscreenchange"].forEach(ev => document.addEventListener(ev, () => {
+    const on = !!(document.fullscreenElement || document.webkitFullscreenElement), b = $("#tvFs"); if (!b) return;
+    b.querySelector("svg").innerHTML = on ? '<path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/>' : '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>';
+    b.setAttribute("aria-label", on ? "Salir de pantalla completa" : "Ver la TV en pantalla completa");
+    if (!on) { try { screen.orientation.unlock(); } catch (e) {} setTimeout(tvReanudar, 300); }
+  }));
+}
+function tvReanudar() {   // al salir de pantalla completa: seguir y volver al directo
+  const v = $("#tvv"); if (!v) return;
+  const recargar = () => {
+    if (window.tvHlsInst) { try { window.tvHlsInst.stopLoad(); window.tvHlsInst.startLoad(-1); } catch (e) {} }
+    else if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = CFG.tvHls; v.load(); }
+    v.play().catch(() => { $("#tvPlay").hidden = false; });
+  };
+  const p = v.play();
+  if (p) p.then(() => setTimeout(() => { if (v.paused || v.readyState < 3) recargar(); }, 1500)).catch(() => recargar());
+}
+function tvPantalla() {
+  const box = $("#tv"), v = $("#tvv");
+  if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  if (box.requestFullscreen) box.requestFullscreen().then(() => { try { screen.orientation.lock("landscape").catch(() => {}); } catch (e) {} }).catch(() => { if (v && v.webkitEnterFullscreen) v.webkitEnterFullscreen(); });
+  else if (box.webkitRequestFullscreen) box.webkitRequestFullscreen();
+  else if (v && v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+}
+function tvSonido(on) {
+  const v = $("#tvv"); if (!v) return; v.muted = !on;
+  const b = $("#tvSnd"); if (!b) return;
+  b.classList.toggle("on", on); b.setAttribute("aria-label", on ? "Silenciar TV" : "Activar sonido de la TV");
+  b.querySelector("svg").outerHTML = on ? IC.vol : IC.mute;
+}
+function renderTV() {
+  if (CFG.senalReal && CFG.tvHls) { tvReal(); return; }
+  $("#tv").innerHTML = `<button class="tv-ph" data-act="tv"><span class="pc">${IC.play}</span><b>Nova TV en vivo</b><small>En la web publicada acá arranca sola la transmisión del estudio, sin sonido</small></button>`;
+}
+const titulo = t => t.toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\bX(\d)/g, "x$1");
+async function datosEnVivo() {
+  if (!CFG.senalReal) return;
+  try {
+    const r = await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${CFG.lat}&longitude=${CFG.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FAsuncion&forecast_days=4`)).json();
+    const c = r.current, d = r.daily;
+    Object.assign(CFG.clima, { act: c.time, t: c.temperature_2m, st: c.apparent_temperature, hum: c.relative_humidity_2m, viento: c.wind_speed_10m, cod: c.weather_code,
+      dias: d.time.map((f, i) => ({ f, cod: d.weather_code[i], max: d.temperature_2m_max[i], min: d.temperature_2m_min[i], ll: d.precipitation_probability_max[i] })) });
+    renderClima();
+  } catch (e) {}
+  try {   // en GitHub Pages lo bloquea CORS: en WordPress se lee desde el servidor
+    const l = await (await fetch(CFG.zaik.api)).json();
+    const ps = (Array.isArray(l) ? l : []).filter(p => p.is_in_stock !== false && p.images && p.images[0]).slice(0, 8);
+    if (ps.length >= 4) { CFG.zaik.productos = ps.map(p => ({ n: titulo(p.name), p: +p.prices.price, url: p.permalink, img: p.images[0].thumbnail || p.images[0].src })); CFG.zaik.vivo = true; renderZaik(); }
+  } catch (e) {}
+}
+
+/* ===== radio ===== */
+function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(()=>el.hidden = true, 3800); }
+function parar() { au.pause(); au.removeAttribute("src"); au.load(); playing = false; renderBotones(); }
+function sonar() {
+  if (!CFG.senalReal) { playing = true; renderBotones(); toast("Vista previa: el tocadiscos gira, pero la señal en vivo suena en la web publicada."); return; }
+  tvSonido(false);
+  au.src = CFG.stream + (CFG.stream.includes("?") ? "&" : "?") + "t=" + Date.now();
+  au.volume = $("#vol").value / 100;
+  renderBotones(true);
+  au.play().then(()=>{ playing = true; renderBotones(); }).catch(()=>{ playing = false; renderBotones(); toast("No se pudo conectar con la señal. Probá de nuevo en unos segundos."); });
+}
+au.addEventListener("waiting", ()=> playing && renderBotones(true));
+au.addEventListener("playing", ()=>{ playing = true; renderBotones(); });
+au.addEventListener("error", ()=>{ if (playing && CFG.senalReal) { playing = false; renderBotones(); toast("Se cortó la señal. Tocá play para reconectar."); } });
+$("#vol").addEventListener("input", e => { au.volume = e.target.value / 100; au.muted = false; try { localStorage.setItem("nova_vol", e.target.value); } catch (x) {} renderBotones(); });
+if ("mediaSession" in navigator) { try { navigator.mediaSession.setActionHandler("play", sonar); navigator.mediaSession.setActionHandler("pause", parar); } catch (e) {} }
+
+function abrirFull() { $("#full").hidden = false; document.body.style.overflow = "hidden"; }
+function cerrarFull() { $("#full").hidden = true; document.body.style.overflow = ""; if (location.hash === "#en-vivo") history.replaceState(null, "", "#inicio"); }
+const menu = abierto => { $("#drawer").hidden = !abierto; };
+function ruta() {
+  let h = location.hash.slice(1);
+  if (h === "en-vivo") { menu(false); abrirFull(); return; }
+  if (!VIEWS.includes(h)) h = "inicio";
+  $$("[data-view]").forEach(v => v.hidden = v.dataset.view !== h);
+  $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + h));
+  if (h === "programacion") renderProg();
+  menu(false); if (!$("#full").hidden) cerrarFull();
+  window.scrollTo(0, 0);
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const a = b.dataset.act;
+  if (a === "play") playing ? parar() : sonar();
+  else if (a === "mute") { au.muted = !au.muted; renderBotones(); }
+  else if (a === "share") { const url = location.href.split("#")[0] + "#en-vivo"; (navigator.clipboard ? navigator.clipboard.writeText(`Escuchá Radio Nova 94.1 FM en vivo: ${url}`) : Promise.reject()).then(()=>toast("Enlace copiado para compartir.")).catch(()=>toast("Copiá este enlace: " + url)); }
+  else if (a === "open") abrirFull();
+  else if (a === "close") cerrarFull();
+  else if (a === "menu") menu(true);
+  else if (a === "menu-close") menu(false);
+  else if (a === "logo") { if (location.hash === "#inicio" || !location.hash) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } try { window.novaLogoPlay(); } catch (x) {} }
+  else if (a === "zk-prev") zkMover(-1);
+  else if (a === "zk-next") zkMover(1);
+  else if (a === "dc") { dcSel = b.dataset.k; renderClasicos(); }
+  else if (a === "tv-fs") tvPantalla();
+  else if (a === "tv-play") { $("#tvPlay").hidden = true; tvReanudar(); }
+  else if (a === "tv-snd") { const v = $("#tvv"); const on = v && v.muted; tvSonido(on); if (on && playing) { parar(); toast("Pausamos la radio para que escuches Nova TV."); } }
+  else if (a === "tv") toast("En la web publicada acá se ve Nova TV en vivo.");
+  else if (a === "pg-dia") { pgDia = +b.dataset.d; renderProg(); }
+  else if (a === "rk-prev" || a === "rk-next") { const r = $("#rkHome"); r.scrollBy({ left: (a === "rk-next" ? 1 : -1) * r.clientWidth * .8, behavior: "smooth" }); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { if (!$("#full").hidden) cerrarFull(); menu(false); }
+  if (e.target.closest("#rkHome") && (e.key === "ArrowRight" || e.key === "ArrowLeft")) $("#rkHome").scrollBy({ left: (e.key === "ArrowRight" ? 1 : -1) * 200, behavior: "smooth" });
+});
+window.addEventListener("hashchange", ruta);
+/* burbujas de WhatsApp en "Pedí tu clásico" */
+{ const fly = $("#waFly"), MSJ = ["¡Hola Nova!","Pasame algo de los 80","Un saludo desde Oviedo","Pedido: Hotel California","Saludos desde Buenos Aires","Feliz cumple, mamá","Una de Soda Stereo","Para los del taller"];
+  let k = 0, visible = false;
+  const lanzar = () => {
+    if (fly.querySelectorAll(".bub").length >= 3) return;
+    const b = document.createElement("span"); b.className = "bub";
+    b.textContent = MSJ[k++ % MSJ.length]; const ok = document.createElement("i"); ok.textContent = "✓✓"; b.appendChild(ok);
+    const movil = innerWidth < 700, izq = !movil && Math.random() < .5;
+    b.style.setProperty("--dx", (izq ? -1 : 1) * (movil ? 15 + Math.random() * 35 : 30 + Math.random() * 70) + "px");
+    b.style.setProperty("--dy", -(movil ? 45 + Math.random() * 20 : 120 + Math.random() * 30) + "px");
+    b.style.setProperty("--rot", (izq ? -1 : 1) * (4 + Math.random() * 8) + "deg");
+    fly.appendChild(b); b.addEventListener("animationend", () => b.remove());
+    const w = $("#waCta"); w.classList.remove("sent"); void w.offsetWidth; w.classList.add("sent");
+  };
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    try { new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(fly); } catch (e) { visible = true; }
+    setTimeout(() => visible && lanzar(), 600);
+    setInterval(() => { if (visible && !document.hidden) lanzar(); }, 2200);
+    $("#waCta").addEventListener("pointerenter", lanzar);
+  } }
+/* ecualizador de LEDs junto a "Nova TV" */
+{ const leds = $$("#led i"); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (document.hidden) return; const f = playing ? 1 : .45; leds.forEach((l, i) => l.style.setProperty("--h", Math.round((20 + Math.random() * 80) * f) + "%")); }, 180); else leds.forEach(l => l.style.setProperty("--h","50%")); }
+$("#adForm").addEventListener("input", armarWA);
+$("#adForm").addEventListener("submit", e => e.preventDefault());
+{ const r = $("#zkRow"); ["mouseenter","focusin","touchstart"].forEach(ev=>r.addEventListener(ev,()=>zkPausa=true,{passive:true})); ["mouseleave","focusout"].forEach(ev=>r.addEventListener(ev,()=>zkPausa=false));
+  r.addEventListener("keydown", e => { if (e.key === "ArrowRight") zkMover(1); if (e.key === "ArrowLeft") zkMover(-1); });
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (!zkPausa && !document.hidden && !$("[data-view=inicio]").hidden) zkMover(1); }, 3400); }
+try { pgDia = ahora().d; renderEstructura(); renderClasicos(); renderClima(); renderPublicidad(); renderZaik(); renderTV(); renderAhora(); cargarEmitidas(); ruta(); datosEnVivo(); }
+catch (err) { document.body.insertAdjacentHTML("afterbegin", `<p style="background:#c0392b;color:#fff;padding:12px;margin:0">Error al cargar la página: ${esc(err.message)}</p>`); }
+setInterval(() => { try { renderAhora(); if (!$("[data-view=programacion]").hidden) renderProg(); } catch (e) {} }, 60000);
+setInterval(cargarEmitidas, 20000);
+setInterval(() => { try { datosEnVivo(); } catch (e) {} }, 10 * 60000);
+}
+</script>
+</body>
+</html>
