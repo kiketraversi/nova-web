@@ -57,9 +57,10 @@ h1,h2,h3{margin:0}
 .hd-date svg{width:15px;height:15px;color:var(--vi)}
 .nv-logo{position:relative;display:block}
 .nv-logo::before{content:"";position:absolute;left:50%;top:50%;width:120%;height:220%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,252,247,.95),rgba(255,252,247,.6) 55%,transparent);pointer-events:none}
-.nv-logo svg{position:relative;width:380px;height:auto;overflow:visible}
-.wa{display:inline-flex;align-items:center;gap:8px;background:#1FA855;color:#fff;font-weight:800;font-size:13px;border-radius:99px;padding:10px 16px;white-space:nowrap}
-.wa:hover{background:#178a45}
+.nv-logo svg{position:relative;width:330px;height:auto;overflow:visible}
+.wa{display:inline-flex;align-items:center;gap:8px;background:var(--vi);color:#fff;font-weight:800;font-size:13px;border-radius:99px;padding:10px 16px;white-space:nowrap}
+.wa:hover{background:var(--vi2)}
+.hd .wa{background:var(--or);box-shadow:0 6px 16px rgba(238,125,5,.3)}.hd .wa:hover{background:var(--or2)}
 .wa svg{width:18px;height:18px;flex:none}
 .hd .wa{justify-self:end}
 .menu-btn{display:none}
@@ -92,7 +93,7 @@ h1,h2,h3{margin:0}
 .led i{width:6px;height:100%;background:repeating-linear-gradient(to top,var(--am) 0 3px,transparent 3px 4px);-webkit-mask:linear-gradient(to top,#000 var(--h,40%),transparent var(--h,40%));mask:linear-gradient(to top,#000 var(--h,40%),transparent var(--h,40%));opacity:.85}
 .led i:nth-child(3n){background:repeating-linear-gradient(to top,var(--or) 0 3px,transparent 3px 4px)}
 .led i:nth-child(4n){background:repeating-linear-gradient(to top,var(--vi3) 0 3px,transparent 3px 4px)}
-.tv{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 24px 60px rgba(158,26,118,.35),0 6px 18px rgba(0,0,0,.5)}
+.tv{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;border:12px solid var(--cr);box-shadow:inset 0 0 0 1px rgba(42,14,37,.25),0 0 0 1px rgba(255,255,255,.35),0 24px 60px rgba(0,0,0,.45)}
 .tv video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
 .tv-snd{position:absolute;left:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.66);color:#fff;border-radius:99px;padding:9px 14px;font-weight:800;font-size:13px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .tv-snd svg{width:18px;height:18px}
@@ -105,8 +106,8 @@ h1,h2,h3{margin:0}
 .tv-fs svg{width:18px;height:18px}
 .tv-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:74px;height:74px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 .tv-play svg{width:32px;height:32px;margin-left:4px}
-.tv:fullscreen{border-radius:0;width:100vw;height:100vh;aspect-ratio:auto}
-.tv:-webkit-full-screen{border-radius:0;width:100vw;height:100vh}
+.tv:fullscreen{border:0;border-radius:0;width:100vw;height:100vh;aspect-ratio:auto}
+.tv:-webkit-full-screen{border:0;border-radius:0;width:100vw;height:100vh}
 .tv-off{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,var(--ci),var(--vi));color:#fff;font-weight:800}
 .tv-ph{position:absolute;inset:0;width:100%;display:grid;place-items:center;align-content:center;gap:12px;color:#fff;text-align:center;background:linear-gradient(90deg,#FFF4E2 0 14.28%,#F6B23C 0 28.56%,#EE7D05 0 42.84%,#C2449F 0 57.12%,#9E1A76 0 71.4%,#5A1446 0 85.68%,#2A0E25 0)}
 .tv-ph::before{content:"";position:absolute;inset:0;background:rgba(31,10,27,.5)}
@@ -441,11 +442,12 @@ h1,h2,h3{margin:0}
  .menu-btn{display:grid;color:var(--vi)}
  .hd-date{display:none}
  .nv-logo{justify-self:center}
- .nv-logo svg{width:min(56vw,230px)}
+ .nv-logo svg{width:min(50vw,205px)}
  .hd .wa{width:44px;height:44px;padding:0;justify-content:center}
  .hd .wa span{display:none}
  .nav{display:none}
  .tv-h{margin-bottom:10px}
+ .tv{border-width:6px;border-radius:14px}
  .tvb.band{padding-top:16px}
  .tv-ph{gap:8px}.tv-ph small{display:none}.tv-ph .pc{width:56px;height:56px}.tv-ph .pc svg{width:26px;height:26px}.tv-ph::after{height:12%}
  .air{gap:12px 14px;padding:14px;margin-top:12px}
@@ -505,15 +507,15 @@ h1,h2,h3{margin:0}
  <clipPath id="hShClip"><use href="#nvB"/></clipPath>
  <linearGradient id="hShG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <radialGradient id="hLab" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#F9A443"/><stop offset="1" stop-color="#EE7D05"/></radialGradient>
+ <radialGradient id="hVshG"><stop offset="0" stop-color="#2A0E25" stop-opacity=".9"/><stop offset="1" stop-color="#2A0E25" stop-opacity="0"/></radialGradient>
 </defs>
-<circle id="hW1" cx="452" cy="162" r="172" fill="none" stroke="#EE7D05" stroke-width="8" opacity="0"/>
-<circle id="hW2" cx="452" cy="162" r="172" fill="none" stroke="#9E1A76" stroke-width="5" opacity="0"/>
-<g id="hVin" opacity="0"><circle cx="452" cy="162" r="170" fill="#150a13"/><circle cx="452" cy="162" r="72" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="81" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="99" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="108" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="117" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="126" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="135" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="144" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="153" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="162" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><path d="M452 162L560 20A170 170 0 0 1 610 80Z" fill="#fff" opacity=".1"/><path d="M452 162L344 304A170 170 0 0 1 294 244Z" fill="#fff" opacity=".07"/><circle cx="452" cy="162" r="58" fill="url(#hLab)"/><circle cx="452" cy="162" r="7" fill="#150a13"/></g>
+<ellipse id="hVsh" cx="452" cy="338" rx="150" ry="16" fill="url(#hVshG)" opacity="0"/>
 <use id="hO" href="#nvO" style="fill:#9E1A76"/>
 <use id="hN" href="#nvN" style="fill:#9E1A76"/><use id="hV" href="#nvV" style="fill:#9E1A76"/><use id="hA" href="#nvA" style="fill:#9E1A76"/>
 <g clip-path="url(#hBclip)"><use id="hB" href="#nvB" style="fill:#9E1A76"/></g>
 <use id="h9" href="#nv9" style="fill:#EE7D05"/><use id="h4" href="#nv4" style="fill:#EE7D05"/><use id="hD" href="#nvD" style="fill:#EE7D05"/><use id="h1" href="#nv1" style="fill:#EE7D05"/>
 <g clip-path="url(#hShClip)"><rect id="hSh" x="-520" y="-20" width="380" height="370" fill="url(#hShG)" transform="skewX(-20)"/></g>
+<g id="hVin" opacity="0"><circle cx="452" cy="162" r="170" fill="#150a13"/><circle cx="452" cy="162" r="72" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="81" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="99" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="108" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="117" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="126" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="135" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="144" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="153" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><circle cx="452" cy="162" r="162" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><path d="M452 162L560 20A170 170 0 0 1 610 80Z" fill="#fff" opacity=".12"/><path d="M452 162L344 304A170 170 0 0 1 294 244Z" fill="#fff" opacity=".08"/><circle cx="452" cy="162" r="60" fill="url(#hLab)"/><use href="#nvO" transform="translate(452 162) scale(.15) translate(-452 -162)" style="fill:#9E1A76"/><circle cx="452" cy="162" r="6" fill="#150a13"/><circle cx="452" cy="162" r="168" fill="none" stroke="#000" stroke-width="4"/></g>
 </svg></a>
   <a class="wa" id="waTop" target="_blank" rel="noopener"></a>
  </div></div>
@@ -710,61 +712,77 @@ h1,h2,h3{margin:0}
 
 <div class="toast" id="toast" hidden role="status"></div>
 <audio id="au" preload="none"></audio>
-<script>/* logo animado: la O de NOVA es un vinilo que gira */
+<script>/* logo animado: un vinilo rueda a lo largo del logo y lo va haciendo aparecer; la O sigue girando */
 {
   const S = document.getElementById("nvSvg"); if (S) {
   const $i = id => document.getElementById(id);
-  const E = { vin:$i("hVin"), O:$i("hO"), N:$i("hN"), V:$i("hV"), A:$i("hA"), Br:$i("hBr"), d9:$i("h9"), d4:$i("h4"), dD:$i("hD"), d1:$i("h1"), sh:$i("hSh"), w1:$i("hW1"), w2:$i("hW2") };
-  const CX = 452, CY = 162;
+  const E = { vin:$i("hVin"), sh0:$i("hVsh"), O:$i("hO"), N:$i("hN"), V:$i("hV"), A:$i("hA"), Br:$i("hBr"), d9:$i("h9"), d4:$i("h4"), dD:$i("hD"), d1:$i("h1"), sh:$i("hSh") };
+  const CX = 452, CY = 162, R = 170, X0 = -240, X1 = 2160;
+  const PASE_CADA = 9000, PASE_DUR = 1800, ENTRADA = 1900, FIN = 2550;   // milisegundos
   const clamp = x => x < 0 ? 0 : x > 1 ? 1 : x;
-  const prog = (t, a, b) => clamp((t - a) / (b - a));
   const outCubic = x => 1 - Math.pow(1 - x, 3);
   const outExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+  const inOut = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
   const outBack = (x, s) => { s = s || 1.7; const c = s + 1; return x <= 0 ? 0 : 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
   const at = (s, x, y) => `translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})`;
-  const DIG = [[E.d9,1350,163,850],[E.d4,1515,163,930],[E.dD,1640,250,1010],[E.d1,1725,163,1090]];
-  const LET = [[E.N,132,250],[E.V,753,350],[E.A,991,450]];
-  let ang = 0, vel = 0, entering = false, raf = 0, t0 = null, last = 0, visible = true;
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function render(t) {
-    const pv = outBack(prog(t, 0, 480), 1.4), fv = 1 - prog(t, 950, 1450);
-    E.vin.setAttribute("opacity", (t < 950 ? Math.min(1, t / 120) : fv).toFixed(3));
-    E.vin.setAttribute("transform", at(Math.max(.001, pv * (1 - .06 * prog(t, 950, 1450))), CX, CY) + ` rotate(${t * .9} ${CX} ${CY})`);
-    LET.forEach(([el, cx, d]) => { const p = prog(t, d, d + 460), e = outBack(p, 1.6);
-      el.setAttribute("opacity", Math.min(1, p * 2.5).toFixed(3));
-      el.setAttribute("transform", `translate(0 ${(1 - outCubic(p)) * 70}) ` + at(.55 + .45 * e, cx, 300)); });
-    E.Br.setAttribute("width", (830 * outCubic(prog(t, 600, 1060))).toFixed(1));
-    DIG.forEach(([el, cx, cy, d]) => { const p = prog(t, d, d + 320);
-      el.setAttribute("opacity", p > 0 ? 1 : 0); el.setAttribute("transform", at(Math.max(.001, outBack(p, 2.2)), cx, cy)); });
-    const po = prog(t, 650, 1550);
-    E.O.setAttribute("opacity", Math.min(1, prog(t, 650, 900) * 1.1).toFixed(3));
-    ang = -600 * (1 - outExpo(po));
-    E.O.setAttribute("transform", `rotate(${ang.toFixed(2)} ${CX} ${CY}) ` + at(1.22 - .22 * outCubic(po), CX, CY));
-    const ps = prog(t, 1450, 2050);
-    E.sh.setAttribute("x", (-520 + 2600 * ps).toFixed(0));
-    [[E.w1, 1300], [E.w2, 1480]].forEach(([w, d]) => { const p = prog(t, d, d + 800);
-      w.setAttribute("r", (172 + 150 * outCubic(p)).toFixed(1)); w.setAttribute("opacity", (p > 0 && p < 1 ? .7 * (1 - p) : 0).toFixed(3)); });
+  /* [elemento, borde izquierdo, centro x, centro y] */
+  const PIEZAS = [[E.N,0,132,300],[E.V,609,753,300],[E.A,853,991,300],[E.d9,1280,1352,160],[E.d4,1430,1516,164],[E.dD,1610,1639,250],[E.d1,1690,1712,161]];
+  const vinilo = (p, alfa) => {   // posición del disco: rueda (gira según lo que avanza)
+    const x = X0 + (X1 - X0) * inOut(p), dx = x - CX, a = (x - X0) / R * 57.2958;
+    E.vin.setAttribute("transform", `translate(${dx.toFixed(1)} 0) rotate(${a.toFixed(1)} ${CX} ${CY})`);
+    E.sh0.setAttribute("transform", `translate(${dx.toFixed(1)} 0)`);
+    const fade = x < X0 + 260 ? (x - X0) / 260 : x > X1 - 260 ? (X1 - x) / 260 : 1;
+    E.vin.setAttribute("opacity", (clamp(fade) * alfa).toFixed(3)); E.sh0.setAttribute("opacity", (clamp(fade) * alfa * .35).toFixed(3));
+    return x;
+  };
+  let angO = 0;
+  const ponerO = (s, extra) => E.O.setAttribute("transform", `rotate(${(angO + (extra || 0)).toFixed(2)} ${CX} ${CY})` + (s && s !== 1 ? " " + at(s, CX, CY) : ""));
+  function entrada(t) {   // 0 … FIN
+    const x = vinilo(clamp(t / ENTRADA), 1);
+    PIEZAS.forEach(([el, x0, cx, cy]) => { const q = clamp((x - x0) / 230);
+      el.setAttribute("opacity", Math.min(1, q * 3).toFixed(3)); el.setAttribute("transform", `translate(0 ${((1 - outCubic(q)) * 40).toFixed(1)}) ` + at(Math.max(.001, .5 + .5 * outBack(q, 1.8)), cx, cy)); });
+    E.Br.setAttribute("width", Math.max(0, Math.min(830, x - 1093 + 40)).toFixed(1));
+    const qo = clamp((x - 285) / 520);
+    E.O.setAttribute("opacity", Math.min(1, qo * 3).toFixed(3));
+    angO = 0; ponerO(.6 + .4 * outBack(clamp(qo * 1.4), 1.5), -480 * (1 - outExpo(qo)));
+    E.sh.setAttribute("x", (-520 + 2600 * clamp((t - 1950) / 600)).toFixed(0));
   }
-  const FIN = 2400;
+  function pase(t) {   // el disco vuelve a pasar y empuja las letras al pasar
+    const x = vinilo(clamp(t / PASE_DUR), 1);
+    PIEZAS.forEach(([el, x0, cx, cy]) => { const d = (x - cx) / 190, b = Math.exp(-d * d * 2.2);
+      el.setAttribute("opacity", 1); el.setAttribute("transform", `translate(0 ${(-14 * b).toFixed(1)}) ` + at(1 + .07 * b, cx, cy)); });
+    const d = (x - CX) / 190; ponerO(1 + .06 * Math.exp(-d * d * 2.2));
+  }
+  function quieto() { PIEZAS.forEach(([el]) => { el.setAttribute("opacity", 1); el.removeAttribute("transform"); }); E.Br.setAttribute("width", 830); E.O.setAttribute("opacity", 1); E.vin.setAttribute("opacity", 0); E.sh0.setAttribute("opacity", 0); E.sh.setAttribute("x", -520); ponerO(1); }
+  /* cuadro exacto en el tiempo T (ms), para exportar el video: entrada, 1,5 s quieto, pase del disco */
+  window.novaLogoAt = (T, giro) => { giro = giro || 30;
+    if (T < FIN) { entrada(T); return; }
+    angO = ((T - FIN) / 1000 * giro) % 360;
+    const k = T - FIN - 1500;
+    if (k >= 0 && k < PASE_DUR) pase(k); else quieto();
+  };
+  if (!window.NOVA_EXPORT) {
+  let mode = "enter", t0 = null, pasoT = 0, vel = 0, last = 0, raf = 0, visible = true;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   function loop(now) {
-    if (entering) {
-      if (t0 === null) t0 = now;
-      const t = now - t0; render(Math.min(t, FIN));
-      if (t >= FIN) { entering = false; ang = 0; vel = 0; last = now; }
-    } else if (!reduce) {
-      const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if (t0 === null) { t0 = now; last = now; }
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if (mode === "enter") { const t = now - t0; if (t >= FIN) { mode = "idle"; pasoT = now; quieto(); } else entrada(t); }
+    if (mode !== "enter") {
       const target = document.body.classList.contains("playing") ? 200 : 16;   // grados por segundo: 200 ≈ 33 rpm
-      vel += (target - vel) * Math.min(1, dt * 1.6);
-      ang = (ang + vel * dt) % 360;
-      E.O.setAttribute("transform", `rotate(${ang.toFixed(2)} ${CX} ${CY})`);
+      vel += (target - vel) * Math.min(1, dt * 1.6); angO = (angO + vel * dt) % 360;
+      if (mode === "idle" && now - pasoT >= PASE_CADA) { mode = "pass"; pasoT = now; }
+      if (mode === "pass") { const t = now - pasoT; if (t >= PASE_DUR) { mode = "idle"; pasoT = now; quieto(); } else pase(t); }
+      else ponerO(1);
     }
-    raf = (visible && !document.hidden) || entering ? requestAnimationFrame(loop) : 0;
+    raf = (visible && !document.hidden) || mode === "enter" ? requestAnimationFrame(loop) : 0;
   }
   const kick = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); } };
-  window.novaLogoPlay = () => { if (reduce) { render(FIN); return; } entering = true; t0 = null; render(0); kick(); };
+  window.novaLogoPlay = () => { if (reduce) { quieto(); return; } mode = "enter"; t0 = null; entrada(0); kick(); };
   try { new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(S); } catch (e) {}
   document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
   window.novaLogoPlay();
+  }
   }
 }
 </script>
@@ -816,8 +834,8 @@ const CFG = {
     { dias:[1,2,3,4,5], ini:"06:00", fin:"09:00", nombre:"Despertar Clásico", con:"", desc:"Noticias, clima y clásicos para arrancar el día." },
     { dias:[1,2,3,4,5], ini:"09:00", fin:"12:00", nombre:"Mañana Retro", con:"", desc:"Los clásicos de los 70, 80 y 90 que nunca pasan de moda." },
     { dias:[1,2,3,4,5], ini:"12:00", fin:"14:00", nombre:"Mediodía Nova", con:"", desc:"Saludos y pedidos por WhatsApp." },
-    { dias:[1,2,3,4,5], ini:"14:00", fin:"18:00", nombre:"Tarde de Clásicos", con:"", desc:"Pop, rock y baladas en inglés y en español." },
-    { dias:[1,2,3,4,5], ini:"18:00", fin:"20:00", nombre:"El Club Retro", con:"", desc:"Programa real de Nova (visto en Nova TV): lunes a viernes de 18:00 a 20:00." },
+    { dias:[1,2,3,4,5], ini:"14:00", fin:"16:00", nombre:"Tarde de Clásicos", con:"", desc:"Pop, rock y baladas en inglés y en español." },
+    { dias:[1,2,3,4,5], ini:"16:00", fin:"20:00", nombre:"El Club Retro", con:"", desc:"Los clásicos de siempre, de lunes a viernes de 16:00 a 20:00." },
     { dias:[1,2,3,4,5], ini:"20:00", fin:"22:00", nombre:"Noche de Baladas", con:"", desc:"Baladas románticas para cerrar el día." },
     { dias:[6], ini:"08:00", fin:"12:00", nombre:"Sábado Disco", con:"", desc:"Lo mejor de la música disco y los enganchados." },
     { dias:[0], ini:"08:00", fin:"12:00", nombre:"Domingo en Español", con:"", desc:"Clásicos del rock y el pop en español." }
