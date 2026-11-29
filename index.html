@@ -782,6 +782,7 @@ h1,h2,h3{margin:0}
   try { new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(S); } catch (e) {}
   document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
   window.novaLogoPlay();
+  setTimeout(() => { if (mode === "enter" && t0 === null) { mode = "idle"; pasoT = performance.now(); quieto(); } }, 2500);   // pestaña en segundo plano: mostrar el logo igual
   }
   }
 }
